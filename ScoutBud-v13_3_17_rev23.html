@@ -1,0 +1,2292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ScoutBud</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,AAABAAMAEBAAAAEAIABoBAAANgAAACAgAAABACAAKBEAAJ4EAAAwMAAAAQAgAGgmAADGFQAAKAAAABAAAAAgAAAAAQAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//VkwS/5F6Bv+ReQX/knkF/5B4Bf9VRwr/My4S/5J6Bv+SeQX/knkF/5J5Bf98Zwf/HRoO/w8PD/8PDw//Dw8P/xsaEf+umBP/u6IO/7qgDv/GqAz/17MB/0k/Dv/Ztwf/0K8F/72hDP++ogz/2LQE/5yBBf8PDw//Dw8P/w8PD/8PDw//EhEP/zcwDf86Mw3/UUcQ/+C/A/94Zgn/uqAO/7ydA/8PDw//Dw8P/5aBD//VsQH/HBoO/w8PD/8PDw//Dw8P/4R2Dv/y1wL/8NQC/+3RAv/qzQL/fW8O/45+E//hwgL/Ix8O/w8PD/9jWBP/2bUB/0k+C/8PDw//Dw8P/w8PD/+RhRf/89oC/1VPGv9IRRv/REAa/xMTEP9eVxn/7tIC/1tPC/8PDw//NzMV/+LBA/98agn/Dw8P/w8PD/8PDw//T0sd//jgBf/UvQX/ybMF/8myBv+QgAr/KScY//bdCf/p0Aj/yLEG/9C3Bf/s0AL/lIEJ/w8PD/8PDw//Dw8P/w8PD/9qZCL/rJ8e/66gHP+toBv/rJ4b/zQvFP/cyRb/1L0K/5OIHP+snRf/opQV/zEuEv8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//pZgb//PZAv8bGA7/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/2JdIP/Twhr/PjgT/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAACAAAABAAAAAAQAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/ysnEf9NPwv/TD8L/0w/Cv9MPwr/TD8K/0w/Cv9MPwr/TD8K/0c6C/8fGw7/Dw8P/w8PD/84MQ//TUAL/00/Cv9NPwr/TT8K/00/Cv9NPwr/TT8K/00/Cv9BNgv/FxUO/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//GhkR/8iwG//XtAL/17UB/9e0Af/XtAH/17QB/9i0Af/YtAD/17QB/8unAv9cTAr/Dw8P/3ZrG//YtAH/2LQB/9i0Af/YtAD/2LQB/9i0AP/YtAH/2LMA/9ayAf/BngP/RjoM/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//PzsY/9y+Ef/ZtgH/2bYB/9m1AP/YtAD/2LQA/9izAP/YtAH/2LMB/9SvAf89NAz/Qj0X/9u4B//XswH/2LMB/9ezAf/XswH/17MB/9ezAf/XsgH/17IB/9ezAf/OqgL/NCwN/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Zl4e/56OHv+ejh3/nY4c/52MHP+djBv/nYsa/8uwFv/ZtQH/2bUB/5F5B/8UFBD/27wU/9i0Af/YtAH/u6ES/6OQGP+jjxf/o48Y/6mVF//augz/2LMB/9ezAP+YfQb/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//UUsc/969Bf/cugH/xqUD/xAQD/+xnBj/2bUB/9i1Af+HcAf/Dw8P/w8PD/8PDw//Dw8P/3VpG//YtAL/17QB/82qAf8XFQ//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8aGA//WUsM/2ZXC/9mVwz/ZlYL/2VWC/+AbAz/5MUG/+LBAv/dvQP/LCcO/4J1Hv/cugH/27gB/7iZBP8PDw//Dw8P/w8PD/8PDw//LywV/928DP/YtAH/17IB/z00DP8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//FBMP/8CoC//w1QP/8NQC/+/SAv/t0AL/684C/+rLAv/oygL/58kC/+XHBP83MA7/UEsd/+PEB//gwAH/2bgD/yIeDv8PDw//Dw8P/w8PD/8PDw//z7MV/9i0Af/YtAH/bFoK/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/9HQRn/9NsH//TaAf/02gH/89kC//LXAv/x1gL/79QC/+3SAv/s0QP/yLIW/xISD/8cGxL/6tAX/+fIAf/lxwL/TUEL/w8PD/8PDw//Dw8P/w8PD/+hjhj/2rcB/9m2Af+cgQb/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/0RBH//23gz/9dwB//LXBf+QhSX/gnso/4J7KP+Beib/gXol/3JqJP8fHhL/Dw8P/w8PD//GtB//7M8C/+vOAf+AbQr/Dw8P/w8PD/8PDw//Dw8P/3JoHP/gvgL/37wB/8uqBP8SEQ//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//FxcS//PfIP/23QD/8dcE/zUtDf8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/5OJJ//x1gL/8NUC/8arBv8YFw//Dw8P/w8PD/8PDw//TUYZ/+bIBv/kxAL/4MAD/zMsDf8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//wrYr//jfAf/43wH/xq4I/5iFCf+ZhQj/mYUI/5mECf+YhAn/kn4K/x0aDv8PDw//Xlkp//XbBv/12gH/9NoD/8WsCP+diAn/m4YI/5uGB//Eqgj/684C/+nMAv/pywP/S0AN/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/9cWS3/+eIS//ngAv/54AH/+uEC//rhAv/54QL/+eEC//ngA//44AT/m4cM/w8PD/8nJhj/+OEb//fdAf/33gP/9dwR//bcA//02gP/89gD//DVAv/v1AL/7tIC/+zQB/8vKg//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/99eTf/9eIn//riCf/54QX/+eEF//rhBv/54QX/+eEG//ngBv/z2gn/XU8P/w8PD//ayir/+d8A//ngAf+unB7/5dMp//feCv/22wX/9NoF//PZBf/z2g//l4ob/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8mJhv/W1o0/2JgNv9iYDT/YmAy/2JfMf9iXzD/Y18u/2JfL/9VUCP/Dw8P/6OaLf/64QD/+uAA/6+aCv8bGhP/V1Up/2NfKv9kXyj/Y14l/0E+HP8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//bWkz//rhAv/64QD/4scF/xQTD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/80Mx//++QY//rhAP/23AT/OTEN/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xAQD//o2C3/++IB//viAf9sXQ3/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/4F8Nf+sojP/q6Iy/25mIv8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAADAAAABgAAAAAQAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xISD/8jHw//JB8O/yQfDv8kHw7/JB8N/yQfDf8kHw3/JB8N/yQfDf8kHw3/JB8N/yQfDf8jHw3/IR0O/xcWDv8PDw//Dw8P/w8PD/8SEg//Ih4P/yQfDv8kHw3/JB8N/yQfDf8kHw3/JB8N/yQfDf8kHw3/JB8N/yQfDf8kHw3/JB8N/yEdDv8ZFw7/EBAP/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xwbEP+Lehj/s5UJ/7GSBf+xkgX/sJME/7GSBP+xkgT/sZIE/7GSBP+xkgT/sZID/7GSA/+xkgP/qIoE/4VuB/9FOQv/ExIP/w8PD/8bGRD/pI4W/7KTBP+ykgT/spIE/7KSBP+xkgP/spID/7KSBP+xkgP/sZID/7KSA/+ykgP/spID/6qLBP+Mcwb/VUYK/xcVD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xAQD/9RTBv/1LkZ/9e0Af/XtAH/1rQA/9azAP/XswD/17MA/9ezAP/XswD/2LMA/9izAP/XswD/2LQA/9WxAf/CnwP/W0sK/w8PD/8QEA//rZwk/9ezAP/XswD/17MA/9izAP/XswD/17MA/9izAP/XswD/17MA/9ezAP/XswH/17IA/9eyAf/WsQH/y6gD/4lvCP8dGg7/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8QDw//h30n/92+EP/ZtgL/2LUB/9i1Af/YtQD/2LQA/9i0AP/YtAD/2LQA/9izAP/YswH/2LQB/9izAf/YswH/zKcC/z81DP8PDw//c2kf/9u5CP/XswD/17QB/9izAP/YswH/17MB/9ezAf/XswH/17MB/9ezAf/XswH/17IB/9eyAf/XsgH/2LMB/9KuAf94Ygn/FRQP/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//GBcR/6eXJv/jxRT/4sIQ/+HCD//hwg//4cIP/+HADv/gwA7/4MAO/9+/Dv/evQv/2bUC/9i0Af/YtAH/2LQB/5+CB/8ZFw7/NzQW/+XGF//YswH/2LQB/9i0Af/atgX/3rsK/928C//duwv/3rsL/967Cv/duwr/27kI/9ezAf/XsgH/17MB/9ezAP/DoAP/PDMN/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/yclFP9nYB//bGMe/2xjHv9sYx3/a2Mc/2tiHP9rYhv/a2Ib/2tiG/+Cdh3/2b8e/9q2Af/ZtgH/2rYB/8KjBP83Lw3/EhIQ/9W9JP/YtAH/2LQB/9i0Af/Rrwb/hngY/3ltG/94bRv/eGwa/3htG/94bRv/jX8c/97DHf/ZtQP/2LMB/9ezAf/WsgH/h24I/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//joMo/927Bf/cuQH/27kA/9GwAf9YSgv/Dw8P/6GSIv/auAX/2LUB/9i1Af/TrwL/Sz8M/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/05HF//auxL/2LMB/9ezAf/XtAD/wZ4D/xUTD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//WVEZ/+TFDf/fvwH/374B/9u6Af96Zwn/ExIP/2ZdG//hwQ7/2rYB/9m1Af/YtQH/emUI/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/yMhEv+ynBb/2LQD/9i0Af/YswD/0q4B/zkxDf8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//LScO/39pCv+dhAn/oIcJ/6CGCv+ghgr/oIUI/5+FCP+fhAj/u54I/+XGBf/jwwL/48IC/+HBAv+agwn/GxkP/zczFf/fwhf/3bsB/9y5Af/buAH/rpAF/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xcWEP+SgRn/2rcF/9i0Af/YswH/17QB/2dVCv8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xAQD/9BOQ//y64I/+7TBf/w1AP/79MC/+7RA//t0AP/7M8C/+rNA//pywL/6coC/+fJAv/myQL/5scC/+XGA/+kjgr/HhsP/ygmFP/DrRr/4cAD/9+/Av/fvgH/07AE/yMfD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/9yZxv/17YI/9i0Af/YtAH/2LMB/5p/CP8REA//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xkXEP+YiBP/8dcF//PYAv/y2AL/8tgB//HWAv/x1QL/8NQC/+7TAv/t0QH/7c8C/+vOAv/qzgL/6c0C/+jLBf+OfBD/FhUP/xwbEv+jkx7/5scG/+TFAf/jxAH/3r8D/1BCC/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/9RSxr/0bIN/9i1Af/ZtQH/2bUB/7eXBf8kHw7/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/yQiE//Arhn/9dsD//XbAf/12wL/9dsB//TaAv/02QL/89gC//LXA//x1gL/8NQC/+7UA//t0wP/7dMG/93HHf9FPxT/Dw8P/xERD/+DeSL/6cwK/+jJAv/nyQH/5sgC/4RuCf8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8tKxT/zbUX/9u4Af/atwH/2rcB/8inA/8/NAz/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/yMiFf+/ryH/9dwE//XcAf/23AL/9NkH/9bELP/Nwjn/zcE5/83BOP/NwDf/zMA1/8y/NP/JvDP/ppwx/zs5GP8PDw//Dw8P/w8PD/9hWyP/4skO/+vOAv/rzQL/6s0B/7KXB/8XFQ//Dw8P/w8PD/8PDw//Dw8P/w8PD/8REQ//vqwj/9++Av/evAH/3rsB/9SyAv9fTwv/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xkZEv+ilyb/994I//bcAf/23QH/6MwI/zszEP8QEA//EBAP/xAQD/8QEA//EBAP/xAQD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/87ORz/28Yf/+/SAv/u0gL/7tEB/8uwBv8zKw3/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//jIEl/+TFBf/iwQL/4cAC/969Av+AbAn/FBMP/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xAQD/9/eCv/9N0N//feAP/33gH/8NcF/1xNC/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8ZGBL/0ME0//LXA//y1wL/8dYC/+jLBP91ZAz/FBMP/w8PD/8PDw//Dw8P/w8PD/8PDw//dmgd/+jKCf/lxwL/5cUC/+TFAv+iigf/HRoO/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/9ZViv/6dYW//jfAf/43wD/+OAC/8muCf9vYAv/ZFYM/2VWC/9lVwv/ZVYL/2VWC/9mVgv/ZVYL/2NVC/85Mg3/ERAP/w8PD/8PDw//oZk9//TbBf/02gH/9NoC//TaAv/gxAb/kHoK/21dDP9rWwv/a1sK/2tbCv91Ywn/yq4M/+rNAv/pzAL/6MsC/+jKAv+3ngf/Ix8O/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8oKBn/08c+//jgAv/43wH/+OAB//ffAv/x1wT/8NYD//DVA//w1QP/8NUD//DVBP/w1QT/79UF/+3UBv+3nwr/KyYO/w8PD/8PDw//ZGAw//jgGP/22wH/9twB//bcAv/23AP/8tgF/+7TBf/t0QX/7NAE/+rPA//qzgP/7dID/+7RAv/s0AL/7M8C/+vOA/+ymwn/IR4O/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8QEA//Z2Q1//rnLv/54AL/+eEC//ngAv/64QL/+uEC//rhAv/54QL/+eEC//nhAv/54AL/+eAD//ngBP/x2Qj/lH0M/xAQD/8PDw//JycZ//nmMv/43QH/+N4B//jeAv/y2xj/994P//bdA//23AP/9dsE//TZA//z1wL/8dYC//DVAv/v1AL/79MD/+3TBf+TghD/FxUP/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/4WCQf/s2y7/+eIM//rhBf/64QP/+eED//nhA//64QT/+uEE//nhA//54QP/+eAF//ngBf/44AT/6s8L/2NTDf8SEQ//Dw8P/9TIQ//53wL/+d8A//nfAf/mywv/vLA2/+3YHP/43wv/9t0F//bbBP/12gT/89kE//PZBP/y1wX/8dgJ/9fCF/9MRRb/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xYWE/9cWi//p585/83BNv/XyTL/2Mky/9jKMf/YyS//2Mkv/9fILv/XyC3/18gs/9jIK//XyCv/18gu/7KiKv80LhT/Dw8P/5iSOv/54gz/+eAA//rgAf/v1AX/Y1YP/2djLv+vpC3/0cIq/9fGJ//XxiX/18Uk/9bFIv/NvCH/qZwi/1RPHP8REQ//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8QEA//GxsV/ycnG/8rKhz/Kyoc/ysqHP8rKhv/Kyob/ysqG/8rKhr/Kyoa/ysqGv8rKhn/Kyoa/ykoGP8YFxH/Dw8P/1pWJv/65h7/+uEA//rgAP/43wT/j3sL/xAQD/8eHRT/KSgZ/ysqGP8rKhj/KyoX/ysqF/8pJxb/HBsS/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/zMxHP/r2i3/+uEA//rhAP/74QD/yKwJ/xIRD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/yUkGf/GuS7/+uEE//rhAP/64QD/5soH/zEqDv8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xgYE/+hmDD/++IL//viAf/64QD/9t0G/2JRDP8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/xAQD/99eTT/+OEQ//viAf/74gH/++IC/5mDDP8QEA//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/9XVS7/7Nop//zmHP/85hn/++Ya/8SuG/8fHA7/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8kIxj/bGkz/3ZyNP92cjH/dnIz/2llLf8gHxP/Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/w8PD/8PDw//Dw8P/wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==">
+<style>
+  :root {
+    --bg: #0f172a; --card: #1e293b; --hover: #334155; --border: #334155;
+    --text: #f8fafc; --muted: #94a3b8; --accent: #3b82f6; --accent2: #2563eb;
+    --red: #ef4444; --blue: #38bdf8; --yellow: #facc15; --green: #22c55e;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+  body { background: var(--bg); color: var(--text); padding: 16px; line-height: 1.45; }
+  .wrap { max-width: 1680px; width: 100%; margin: 0 auto; }
+  .panel.wide-panel .card { padding: 14px 16px; }
+  .panel.wide-panel table { font-size: 0.78rem; }
+  .panel.wide-panel th, .panel.wide-panel td { padding: 6px 6px; white-space: nowrap; }
+  table th.flt-col,
+  table td.flt-col,
+  .panel.wide-panel table th.flt-col,
+  .panel.wide-panel table td.flt-col {
+    background-color: rgba(250, 204, 21, 0.22) !important;
+    box-shadow: inset 2px 0 0 var(--yellow), inset -2px 0 0 var(--yellow) !important;
+  }
+  table th.flt-col,
+  .panel.wide-panel table th.flt-col {
+    color: #0f172a !important;
+    background-color: var(--yellow) !important;
+    font-weight: 900 !important;
+  }
+  .no-data-divider td {
+    background: rgba(148, 163, 184, 0.12) !important;
+    color: var(--yellow);
+    font-weight: 800;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 10px 8px !important;
+    border-top: 2px solid var(--border);
+    border-bottom: 2px solid var(--border);
+  }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+  h1 { font-size: 1.4rem; font-weight: 800; }
+  h1 span { color: var(--yellow); }
+  .sub { font-size: 0.82rem; color: var(--muted); }
+  .bar { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px; display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin-bottom: 16px; }
+  .scope-group { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 12px; background: var(--bg); border: 1px solid var(--border); padding: 8px 10px; border-radius: 8px; }
+  .scope-lbl { font-size: 0.72rem; font-weight: 700; color: var(--muted); text-transform: uppercase; margin-right: 4px; }
+  .sbtn { background: var(--card); color: var(--muted); border: 1px solid var(--border); padding: 6px 11px; border-radius: 6px; font-weight: 700; font-size: 0.78rem; cursor: pointer; }
+  .sbtn:hover { background: var(--hover); color: var(--text); }
+  .sbtn.active { background: var(--yellow); color: #0f172a; border-color: var(--yellow); }
+  .fg { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 150px; }
+  .fg label { font-size: 0.72rem; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+  input, select, textarea { background: var(--bg); border: 1px solid var(--border); color: var(--text); padding: 8px 10px; border-radius: 6px; font-size: 0.88rem; }
+  button { background: var(--accent); color: #fff; border: none; padding: 9px 14px; border-radius: 6px; font-weight: 600; font-size: 0.85rem; cursor: pointer; }
+  button:hover { background: var(--accent2); }
+  button.sec { background: var(--hover); border: 1px solid var(--border); }
+  button.sec:hover { background: #475569; }
+  button.ok { background: #16a34a; }
+  button.warn { background: #b91c1c; }
+  button.warn:hover { background: #991b1b; }
+  .status { font-size: 0.8rem; color: var(--yellow); width: 100%; }
+  .tabs { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
+  .tbtn { background: var(--card); color: var(--muted); border: 1px solid var(--border); padding: 8px 14px; border-radius: 8px; font-weight: 600; }
+  .tbtn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .panel { display: none; }
+  .panel.active { display: block; }
+  .g4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .g3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 10px; margin-bottom: 14px; }
+  @media (max-width: 800px) { .g2 { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+  .chead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; padding-bottom: 8px; border-bottom: 1px solid var(--border); font-weight: 700; gap: 8px; flex-wrap: wrap; }
+  .badge { font-size: 0.7rem; padding: 2px 7px; border-radius: 99px; font-weight: 700; }
+  .ally { background: rgba(56,189,248,0.18); color: var(--blue); }
+  .opp { background: rgba(239,68,68,0.18); color: var(--red); }
+  .srow { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 0.84rem; color: var(--muted); }
+  .pills { display: flex; gap: 4px; flex-wrap: nowrap; white-space: nowrap; }
+  .pill { width: 28px; height: 26px; flex: 0 0 auto; border-radius: 5px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+  .pill.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .pill.locked { opacity: 0.65; cursor: not-allowed; }
+  .sbox { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px; margin-bottom: 10px; }
+  .sbox h3 { font-size: 0.74rem; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+  .sval { font-size: 1rem; font-weight: 700; color: var(--yellow); margin-bottom: 3px; }
+  .sdesc { font-size: 0.85rem; color: #cbd5e1; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+  th, td { padding: 8px; text-align: left; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-size: 0.74rem; text-transform: uppercase; }
+  .tlink { color: var(--blue); font-weight: 800; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; background: none; border: none; padding: 0; font-size: inherit; }
+  .tlink:hover { color: var(--yellow); background: none; }
+  .tlink.my-team { color: var(--yellow); text-shadow: 0 0 8px rgba(250, 204, 21, 0.35); }
+  .pbar { width: 120px; background: var(--bg); height: 16px; border-radius: 99px; overflow: hidden; border: 1px solid var(--border); position: relative; }
+  .pfill { height: 100%; transition: width 0.25s; }
+  .ptxt { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 0.7rem; font-weight: 800; }
+  .modal-bg { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.78); align-items: center; justify-content: center; padding: 16px; z-index: 50; }
+  .modal-bg.open { display: flex; }
+  .modal { background: var(--card); border: 1px solid var(--border); border-radius: 10px; max-width: 720px; width: 100%; padding: 18px; max-height: 90vh; overflow-y: auto; }
+  .kpi { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px; text-align: center; }
+  .kpi-lbl { font-size: 0.7rem; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .kpi-val { font-size: 1.2rem; font-weight: 800; color: var(--text); margin-top: 2px; }
+  .kpi-sub { font-size: 0.72rem; color: var(--muted); }
+  .win-side {
+    background: rgba(34, 197, 94, 0.16) !important;
+    border-left: 3px solid var(--green) !important;
+    box-shadow: inset 0 0 0 1px rgba(34, 197, 94, 0.35);
+  }
+  .win-tag {
+    display: inline-block;
+    margin-left: 6px;
+    padding: 1px 6px;
+    border-radius: 99px;
+    font-size: 0.68rem;
+    font-weight: 800;
+    background: rgba(34, 197, 94, 0.22);
+    color: var(--green);
+    vertical-align: middle;
+  }
+  .prob-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 800;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    white-space: nowrap;
+  }
+  .prob-pill.fav {
+    border-color: var(--green);
+    background: rgba(34, 197, 94, 0.18);
+    color: var(--green);
+  }
+  .prob-pill.dog {
+    color: var(--muted);
+  }
+  .proj-key {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    color: var(--muted);
+  }
+  .proj-key strong { color: var(--green); }
+  .proj-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1px 6px;
+    border-radius: 6px;
+    font-size: 0.72rem;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+    background: rgba(21, 128, 61, 0.24);
+    border: 1px solid rgba(22, 163, 74, 0.65);
+    color: #4ade80;
+    flex-shrink: 0;
+  }
+  .cell-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+  }
+  .cell-main {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1><span>ScoutBud</span></h1>
+      <div class="sub">Calibrated: 40-pt Auton (90%) • Side-Toggler • 75% Matchload (7–8 Pins) • 4-Motor Drive</div>
+    </div>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <button class="warn" onclick="resetCurrentEventData()">Reset Current Event</button><button class="sec" onclick="trimToSeedAndEvent()">Trim Extra Teams</button>
+      <button class="sec" onclick="document.getElementById('pModal').classList.add('open')">Quick Paste Import</button>
+      <button class="ok" onclick="exportJson()">Backup JSON</button>
+    </div>
+  </header>
+
+  <div class="bar">
+    <div class="fg" style="max-width:130px;"><label>My Team</label><input id="myTeam" value="10565A" onchange="save()"></div>
+    <div class="fg" style="max-width:180px;"><label>Current Event SKU</label><input id="sku" value="VE-V5-26-65867" onchange="onSkuChange()"></div>
+    <div class="fg" style="max-width:170px;"><label>Quick Event Switch</label><select id="skuPreset" onchange="if(this.value){document.getElementById('sku').value=this.value;onSkuChange();syncApi();}"><option value="">-- Select / Saved --</option><option value="VE-V5-26-65867">Columbus Blue Jackets (VE-V5-26-65867)</option>
+<option value="RE-V5RC-26-4727">Slugger Signature (RE-V5RC-26-4727)</option>
+<option value="VE-V5-26-65823">Loveland Robotics (VE-V5-26-65823)</option></select></div>
+    <div class="fg"><label>VEX Events API v2 Bearer Token</label><input type="password" id="tok" placeholder="Paste eyJ... token here" onchange="save()"></div>
+    <button onclick="syncApi()">Sync Live VEX Data</button>
+    <div class="status" id="st">Active Event: <span id="evNameDisplay">Not Synced Yet</span> — Click any team number to view Current Event, All Year, or Excl. Current stats.</div>
+  </div>
+
+  <div class="tabs">
+    <button class="tbtn active" onclick="tab('strat', this)">1. Strategy Engine</button>
+    <button class="tbtn" onclick="tab('sched', this)">2. Schedule & Win Probabilities</button>
+    <button class="tbtn" onclick="tab('teams', this)">3. Pit Scouting & OPR/DPR/CCVM</button>
+    <button class="tbtn" onclick="tab('log', this)">4. Match Log</button>
+    <button class="tbtn" onclick="tab('ranks', this)">5. Qual & Skills Standings</button>
+  </div>
+
+  <div id="p-strat" class="panel active">
+    <div class="sbox" id="nonAttendingBanner" style="display:none; border-color:var(--yellow);">
+      <h3>Observer Mode (10565A Not Registered at This Event)</h3>
+      <div class="sval">Strategy advice disabled for non-attending events</div>
+      <div class="sdesc">You are viewing an event where <strong>10565A</strong> is not on the roster. Switch to your active event SKU (e.g., <strong>VE-V5-26-65867</strong>) for alliance role & matchload recommendations, or use Tabs 2–3 for live rankings, elims, and win probabilities.</div>
+    </div>
+    <div id="stratContent">
+    <div class="g4" id="cards"></div>
+    <div class="g2">
+      <div class="card">
+        <div class="chead"><span>Generated Match Gameplan</span><button class="sec" onclick="addLog()">+ Save to Log</button></div>
+        <div class="sbox"><h3>Matchload Pin Mix</h3><div class="sval" id="oMix"></div><div class="sdesc" id="oMixD"></div></div>
+        <div class="sbox"><h3>Who Matchloads (75% = 7–8 Pins)</h3><div class="sval" id="oWho"></div><div class="sdesc" id="oWhoD"></div></div>
+        <div class="sbox"><h3>Opponent Toggle Play (Side-Toggler)</h3><div class="sval" id="oTog"></div><div class="sdesc" id="oTogD"></div></div>
+        <div class="sbox"><h3>Target Opponent Weakness</h3><div class="sval" id="oWeak"></div><div class="sdesc" id="oWeakD"></div></div>
+      </div>
+      <div class="card">
+        <div class="chead"><span>Alliance Roles</span></div>
+        <div class="sbox"><h3>10565A Anomaly Role</h3><div class="sval" id="oMy"></div><div class="sdesc" id="oMyD"></div></div>
+        <div class="sbox"><h3>Teammate Role</h3><div class="sval" id="oPt"></div><div class="sdesc" id="oPtD"></div></div>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <div id="p-sched" class="panel">
+    <div class="card" style="margin-bottom:14px;">
+      <div class="chead"><span>Qualification Schedule & Dynamic Win Probabilities</span><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;"><label style="display:inline-flex;align-items:center;gap:6px;font-size:0.8rem;font-weight:600;color:var(--text);cursor:pointer;"><input type="checkbox" id="chkMyTeamOnly" onchange="renderSched()"> Only show matches my team was involved in</label><span class="proj-key"><span class="proj-badge">(P)</span> Projected winner before match</span><span class="sub" id="schedScopeNote">Current Event schedule • Click any team # for profile & all-time stats</span></div></div>
+      <div style="overflow-x:auto;"><table><thead><tr><th>Match</th><th>Side</th><th id="hdrCol1">Red</th><th id="hdrCol2">Blue</th><th>Score</th><th>Red Win %</th><th>Blue Win %</th><th>Action</th></tr></thead><tbody id="schedBody"></tbody></table></div>
+    </div>
+    <div class="card">
+      <div class="chead"><span>Live Elimination Bracket & Match Win Probabilities</span><div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;"><span class="proj-key"><span class="proj-badge">(P)</span> Projected winner before match</span><span class="sub" id="elimStatusNote">Synced with VEX API v2 (R16, QF, SF, F)</span></div></div>
+      <div style="overflow-x:auto;"><table><thead><tr><th>Elim Match</th><th>Red Alliance</th><th>Blue Alliance</th><th>Score</th><th>Red Win %</th><th>Blue Win %</th></tr></thead><tbody id="elimBody"></tbody></table></div>
+    </div>
+
+  </div>
+
+  <div id="p-teams" class="panel wide-panel">
+    <div class="card">
+      <div class="chead"><span>Event Teams: Click Team # for Full Profile • Inline 0–3 Pit Scouting</span><div style="display:flex;gap:8px;flex-wrap:wrap;"><button class="sec" onclick="forceHydrateVisible(true)">Refresh Names & Stats</button><button class="ok" onclick="hydrateSeasonForTeams(getVisibleTeamNums())">Load All Season Data</button><button class="sbtn active" id="btnEventOnly" onclick="toggleEventOnly()">Current Event Only</button><button class="sec" onclick="newTeam()">+ Add Team</button></div></div>
+      <div class="scope-group" style="margin-bottom:10px;">
+        <span class="scope-lbl">Stats Scope:</span>
+        <button class="sbtn" id="tbl-sc-all" onclick="setTeamTableScope('all')">All Time</button>
+        <button class="sbtn active" id="tbl-sc-current" onclick="setTeamTableScope('current')">Current Event</button>
+        <button class="sbtn" id="tbl-sc-excl" onclick="setTeamTableScope('excl')">All Time (Excl. Current)</button>
+        <span class="sub" id="teamScopeNote" style="margin-left:auto;">TrueSkill is estimated from W/L/T &amp; margin (no official VEX API TrueSkill endpoint).</span>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center;">
+        <input id="fltTeamNum" placeholder="Team # (e.g. 10565A)" style="max-width:145px;" oninput="renderTeams()">
+        <input id="fltTeam" placeholder="Name / Search..." style="max-width:145px;" oninput="renderTeams()">
+        <input id="fltMinOpr" type="number" step="0.1" placeholder="Min OPR" style="max-width:105px;" oninput="renderTeams()">
+        <input id="fltMaxDpr" type="number" step="0.1" placeholder="Max DPR" style="max-width:105px;" oninput="renderTeams()">
+        <input id="fltMinCcvm" type="number" step="0.1" placeholder="Min CCVM" style="max-width:110px;" oninput="renderTeams()">
+        <input id="fltMinSp" type="number" step="1" placeholder="Min SP" style="max-width:95px;" oninput="renderTeams()">
+        <input id="fltMinTs" type="number" step="0.5" placeholder="Min TrueSkill" style="max-width:125px;" oninput="renderTeams()">
+        <input id="fltMinAw" type="number" step="1" placeholder="Min Auton W%" style="max-width:125px;" oninput="renderTeams()">
+        <select id="teamSortBy" onchange="renderTeams()" style="max-width:175px;">
+          <option value="ccvm">Sort: CCVM</option>
+          <option value="opr">Sort: OPR</option>
+          <option value="dpr">Sort: DPR (Low first)</option>
+          <option value="sp">Sort: SP</option>
+          <option value="trueskill">Sort: TrueSkill</option>
+          <option value="autonWinPct">Sort: Auton Win %</option>
+        </select>
+        <button class="sec" onclick="clearTeamFilters()">Reset Filters</button>
+      </div>
+      <div style="overflow-x:auto;"><table><thead><tr><th>Team</th><th>Name</th><th>Record</th><th>Win%</th><th>Avg Pts</th><th>Est Win%</th><th style="min-width:108px;">Matchloading</th><th style="min-width:108px;">Toggle</th><th style="min-width:108px;">Midfield</th><th style="min-width:108px;">Auton</th><th>OPR</th><th>DPR</th><th>CCVM</th><th>SP</th><th>TrueSkill</th><th>Auton Win%</th><th>AP</th><th>AWP</th></tr></thead><tbody id="teamBody"></tbody></table></div>
+    </div>
+
+  </div>
+
+  <div id="p-log" class="panel">
+    <div class="card">
+      <div class="chead"><span>Qualification Match Log</span><div style="display:flex;gap:8px;flex-wrap:wrap;"><button class="ok" onclick="addLog(true)">+ Auto-Fill Current Matchup</button><button class="sec" onclick="if(confirm('Clear log?')){S.log=[];save();renderLog();}">Clear</button></div></div>
+      <div style="overflow-x:auto;"><table><thead><tr><th>Match</th><th>Partner</th><th>Opponents</th><th>Load Plan</th><th>Toggle Play</th><th>Result</th><th>Notes</th></tr></thead><tbody id="logBody"></tbody></table></div>
+    </div>
+  </div>
+  <div id="p-ranks" class="panel">
+    <div class="g2">
+      <div class="card">
+        <div class="chead"><span>Qualification Rankings</span><span class="sub" id="qualRankMeta">Selected Event</span></div>
+        <div style="overflow-x:auto;"><table><thead><tr><th>Rank</th><th>Team</th><th>W-L-T</th><th>WP</th><th>AP</th><th>SP</th><th>High</th></tr></thead><tbody id="qualRankBody"></tbody></table></div>
+      </div>
+      <div class="card">
+        <div class="chead"><span>Skills Standings</span><span class="sub" id="skillsRankMeta">Driver + Programming</span></div>
+        <div style="overflow-x:auto;"><table><thead><tr><th>Rank</th><th>Team</th><th>Total</th><th>Driver</th><th>Prog</th><th>Attempts</th></tr></thead><tbody id="skillsRankBody"></tbody></table></div>
+        <div style="margin-top:12px; padding-top:10px; border-top:1px solid var(--border);">
+          <div class="chead" style="margin-bottom:6px; padding-bottom:4px; border-bottom:none;"><span>Did Not Attempt Skills</span><span class="sub" id="skillsDnaMeta">0 teams</span></div>
+          <div id="skillsDnaBody" class="sub" style="display:flex; flex-wrap:wrap; gap:6px; line-height:1.8;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TEAM STATS PROFILE MODAL -->
+<div class="modal-bg" id="tModal" onclick="if(event.target===this)closeTeamModal()">
+  <div class="modal">
+    <div class="chead">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <button class="sec" id="tmBackBtn" onclick="popTeamModal()" style="display:none;padding:4px 9px;font-size:0.78rem;">← Back</button>
+        <span id="tmTitle" style="font-size:1.15rem; color:var(--yellow);">Team Profile</span>
+      </div>
+      <button class="sec" onclick="closeTeamModal()">✕</button>
+    </div>
+
+    <!-- 3-WAY SCOPE SWITCHER (ONLY INSIDE TEAM PROFILE) -->
+    <div class="scope-group">
+      <span class="scope-lbl">Stats Scope:</span>
+      <button class="sbtn" id="tm-sc-all" onclick="setModalScope('all')">All Year Stats</button>
+      <button class="sbtn active" id="tm-sc-current" onclick="setModalScope('current')">Current Event Stats</button>
+      <button class="sbtn" id="tm-sc-excl" onclick="setModalScope('excl')">All Year (Excl. Current)</button>
+      <button class="sec" style="padding:5px 10px; font-size:0.74rem; margin-left:auto;" id="tmFetchBtn" onclick="fetchTeamSeasonHistory(activeModalTeam)">Fetch Season History</button>
+    </div>
+    <div class="sub" id="tmScopeTag" style="margin-bottom:10px; color:var(--yellow); font-weight:700;"></div>
+
+    <div class="g3" id="tmKpis"></div>
+    <div class="sbox">
+      <h3>Autonomous & Skills Performance Breakdown</h3>
+      <div class="sdesc" id="tmAutonDetail"></div>
+    </div>
+    <div class="sbox">
+      <h3>Pit Scouting Capabilities (Click 0–3 to Edit)</h3>
+      <div id="tmScoutPills" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:8px; margin-top:6px;"></div>
+    </div>
+    <div class="sbox">
+      <h3>Match History (Selected Scope)</h3>
+      <div style="overflow-x:auto; margin-top:6px;">
+        <table>
+          <thead><tr><th>Event</th><th>Match</th><th>Side</th><th>Partner</th><th>Opponents</th><th>Score</th><th>Result</th></tr></thead>
+          <tbody id="tmMatchHistory"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- QUICK PASTE MODAL -->
+<div class="modal-bg" id="pModal" onclick="if(event.target===this)this.classList.remove('open')">
+  <div class="modal">
+    <div class="chead"><span>Offline Quick Paste Import</span><button class="sec" onclick="document.getElementById('pModal').classList.remove('open')">✕</button></div>
+    <div class="fg" style="margin-bottom:10px;">
+      <label>Assign Imported Matches To Event SKU</label>
+      <input id="pSku" placeholder="e.g. RE-V5RC-26-5334">
+    </div>
+    <p class="sub" style="margin-bottom:8px;">Paste VEX API JSON or schedule lines (e.g. <code>Q1 | 10565A 6978K vs 6978F 76543C | 85 - 60</code>). Importing to a different SKU lets you build your All Year history offline.</p>
+    <textarea id="pTxt" rows="7" style="width:100%; margin-bottom:10px;"></textarea>
+    <div style="display:flex; justify-content:flex-end; gap:8px;">
+      <button class="sec" onclick="document.getElementById('pModal').classList.remove('open')">Cancel</button>
+      <button onclick="doPaste()">Import</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const SEED = {
+  "10565A": { num:"10565A", name:"Anomaly", S:2, T:3, M:1, A:3, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 },
+  "6978K":  { num:"6978K",  name:"Dysfunctional", S:3, T:2, M:2, A:3, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 },
+  "6978F":  { num:"6978F",  name:"AWG", S:2, T:2, M:2, A:2, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 },
+  "6978Y":  { num:"6978Y",  name:"Yellow Jackets", S:2, T:2, M:2, A:2, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 },
+  "6978P":  { num:"6978P",  name:"Panic!", S:2, T:1, M:2, A:1, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 },
+  "6978T":  { num:"6978T",  name:"TerralockX", S:1, T:1, M:1, A:1, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 },
+  "76543F": { num:"76543F", name:"Blue Fish Studios", S:1, T:1, M:1, A:1, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 },
+  "76543C": { num:"76543C", name:"Box of Scraps", S:1, T:1, M:1, A:2, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 }
+};
+
+const DEFAULT_TOK = "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIzIiwianRpIjoiYmI2MmExODM4MTJkZWJlOWMyODVmNDY5ODczYTk4ZDhhYjI1NmRmMjYzOGM0YWZjMTE0NzYxMjk2YjdiNTkxZWNkNmE2NzA0M2YwOGM0N2UiLCJpYXQiOjE3OTc5NjczNzkuNDI1ODMyLCJuYmYiOjE3OTc5NjczNzkuNDI1ODMzLCJleHAiOjI3NDQ3Mzg1NzkuNDIwNjIxOSwic3ViIjoiMTU1MzM0Iiwic2NvcGVzIjpbXX0.AWLVZQ3_B5dBM7KzRtZj-i6RjpuGehErgW3CN83mSPXzW0PLVjS4AxHBkJG3-utNhDgh5n1I9pBFPjHeIYUd9Y7TFYfTOkLbG4OCAwQtMws59aVleXZdpkqCGeM9C9Dh_cMRXro9i5o7PVteIz8nEYf2kChhP196shhpEFkpAsletcpfPpMzHsgtk3ea04o2CZ3ei0Y8-_JJBIhsnnqKEgEpWjORV34bMmJXtpmv4ypqDzCpjLonYTHOpPja-WhLl93xcRaOWg5Alfh-hAcwesupqs1Gw5rp8sBgUD2ic-RqRons1uPzCBEIKw7rjUHircabFPHe_d5UA33Fk1CNWb4fAIyLQSwoIW5R2WSyuXpesOEtZp9bUZUtKeTVZNt8Pe7AUUdHYsUn61umFE5oUk9w0ZHrsSikqb2aISRQFzAKuhHYUGZ4yWv3uVNWL4thFEmXgs_sR_0blmjZRQfT0gaXLmZGD6UiNTHSyXSTYVXZUKO06c0VuyoX3WlHlN1f8krZBpynA19lLMVXAI6Fw2F01MUQ_OIk8oiwj3ViCxIUA-g5y0MGyqRaym8meILEhD60EtQlTwZcuLW2Ea-J-1KJ2lpsSz1l5cEb_4vP8ByKMxGVMaaQ3hIUHDcwN1CxS3B_CaFnCzH-IGKM5-4gmzFt17VW3Ebvrcjk20LK0Fo";
+let S = {
+  myTeam: "10565A", sku: "VE-V5-26-65867", tok: DEFAULT_TOK, evName: "Columbus Blue Jackets Holiday Classic", evStart: null, evEnd: null, eventDates: {},
+  locked: true, curM: "Q1",
+  prof: {
+    me:   { lbl:"My Robot (10565A)", team:"10565A", S:2, T:3, M:1, A:3, b:"ally" },
+    pt:   { lbl:"Partner Robot", team:"6978F", S:2, T:2, M:2, A:2, b:"ally" },
+    opp1: { lbl:"Opponent 1", team:"6978K", S:3, T:2, M:2, A:3, b:"opp" },
+    opp2: { lbl:"Opponent 2", team:"76543C", S:1, T:1, M:1, A:2, b:"opp" }
+  },
+  teams: JSON.parse(JSON.stringify(SEED)),
+  matches: [],
+  eventStats: {},
+  eventNames: {},
+  eventRankings: {},
+  eventSkills: {},
+  eventRosters: {},
+  seasonMatches: [],
+  elimMatches: [],
+  log: []
+};
+
+let activeModalTeam = null;
+let modalTeamStack = [];
+let modalScope = "current";
+let currentStats = {};
+
+function syncModalBackBtn() {
+  const btn = document.getElementById("tmBackBtn");
+  if (!btn) return;
+  if (modalTeamStack.length > 0) {
+    const prev = modalTeamStack[modalTeamStack.length - 1];
+    btn.style.display = "inline-flex";
+    btn.textContent = `← Back (${prev})`;
+  } else {
+    btn.style.display = "none";
+  }
+}
+
+function closeTeamModal() {
+  modalTeamStack = [];
+  activeModalTeam = null;
+  syncModalBackBtn();
+  document.getElementById("tModal").classList.remove("open");
+}
+
+function popTeamModal() {
+  if (!modalTeamStack.length) {
+    closeTeamModal();
+    return;
+  }
+  const prev = modalTeamStack.pop();
+  activeModalTeam = prev;
+  syncModalBackBtn();
+  renderTeamModal(prev);
+  if (S.tok) fetchTeamSeasonHistory(prev, true);
+}
+
+function isEventActiveNow(sku = S.sku) {
+  // Always show data for the selected event SKU (including past events like two weeks ago).
+  return Boolean(sku);
+}
+
+function setStatus(htmlOrText, isHtml = false) {
+  const st = document.getElementById("st");
+  if (!st) return;
+  if (isHtml) st.innerHTML = htmlOrText;
+  else st.textContent = htmlOrText;
+}
+
+function load() {
+  try {
+    const x = JSON.parse(localStorage.getItem("v10565A"));
+    if (x) S = { ...S, ...x };
+  } catch(e){}
+  if (!S.eventStats) S.eventStats = {};
+  if (!S.eventNames) S.eventNames = {};
+  if (!S.eventRankings) S.eventRankings = {};
+  if (!S.eventSkills) S.eventSkills = {};
+  if (!S.eventRosters) S.eventRosters = {};
+  if (!S.seasonMatches) S.seasonMatches = [];
+  if (!S.elimMatches) S.elimMatches = [];
+S.eventNames = {
+    "VE-V5-26-65867": "Columbus Blue Jackets Holiday Classic",
+    "RE-V5RC-26-4727": "Slugger Signature Event",
+    "VE-V5-26-65823": "Loveland Robotics VEX V5",
+    ...(S.eventNames || {})
+  };
+  S.eventDates = {
+    "VE-V5-26-65867": { start: "2026-12-22", end: "2026-12-22" },
+    "RE-V5RC-26-4727": { start: "2026-12-06", end: "2026-12-07" },
+    "VE-V5-26-65823": { start: "2026-12-05", end: "2026-12-05" },
+    ...(S.eventDates || {})
+  };
+  if (!S.teams) S.teams = {};
+  Object.keys(SEED).forEach(num => {
+    if (!S.teams[num]) S.teams[num] = JSON.parse(JSON.stringify(SEED[num]));
+  });
+  Object.values(S.eventStats || {}).forEach(evMap => {
+    if (!evMap || typeof evMap !== "object") return;
+    Object.keys(evMap).forEach(num => {
+      const up = String(num).toUpperCase();
+      if (!S.teams[up]) S.teams[up] = { num:up, name:"", S:1, T:1, M:1, A:1, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 };
+    });
+  });
+  (S.matches || []).forEach(m => { if (!m.eventSku) m.eventSku = S.sku || "VE-V5-26-65867"; });
+  if (!S.pitScores) S.pitScores = {};
+  Object.keys(S.teams || {}).forEach(num => {
+    const up = String(num).toUpperCase();
+    const t = S.teams[up];
+    if (t && S.pitScores[up]) {
+      ["S","T","M","A"].forEach(k => {
+        if (typeof S.pitScores[up][k] === "number") t[k] = S.pitScores[up][k];
+      });
+    } else if (t) {
+      S.pitScores[up] = { S: t.S ?? 1, T: t.T ?? 1, M: t.M ?? 1, A: t.A ?? 1 };
+    }
+  });
+
+  document.getElementById("myTeam").value = S.myTeam;
+  document.getElementById("sku").value = S.sku;
+  document.getElementById("pSku").value = S.sku;
+  if (!S.tok) S.tok = DEFAULT_TOK;
+  if (!S.eventDates) S.eventDates = {};
+  document.getElementById("tok").value = S.tok;
+  const evEl = document.getElementById("evNameDisplay");
+  if (evEl) evEl.textContent = S.eventNames[S.sku] || S.evName || S.sku;
+  const preset = document.getElementById("skuPreset");
+  if (preset) {
+    const skus = new Set(["VE-V5-26-65867", "RE-V5RC-26-4727", "VE-V5-26-65823", S.sku, ...Object.keys(S.eventNames || {})]);
+    preset.innerHTML = `<option value="">-- Select / Saved --</option>` + Array.from(skus).filter(Boolean).map(k => `<option value="${k}" ${k===S.sku?"selected":""}>${S.eventNames[k] ? `${S.eventNames[k]} (${k})` : k}</option>`).join("");
+  }
+}
+
+function save() {
+  S.myTeam = document.getElementById("myTeam").value.trim().toUpperCase() || "10565A";
+  S.sku = document.getElementById("sku").value.trim();
+  S.tok = document.getElementById("tok").value.trim();
+  localStorage.setItem("v10565A", JSON.stringify(S));
+}
+
+function onSkuChange() {
+  save();
+  document.getElementById("pSku").value = S.sku;
+  const evName = S.eventNames[S.sku] || S.sku;
+  setStatus(`Active Event: <span id="evNameDisplay">${evName}</span> — Click any team number to view Current Event, All Year, or Excl. Current stats.`, true);
+  solveCurrentStats();
+  renderTeams();
+  renderSched();
+  renderElims();
+  renderEventLeaderboards();
+  renderCards();
+}
+
+function trimToSeedAndEvent() {
+  const roster = new Set(((S.eventRosters && S.eventRosters[S.sku]) || []).map(n => String(n).toUpperCase()));
+  const curMatchTeams = new Set((S.matches || []).filter(m => m.eventSku === S.sku).flatMap(m => [...(m.red || []), ...(m.blue || [])]).map(n => String(n).toUpperCase()));
+  const keep = new Set([...Object.keys(SEED), S.myTeam.toUpperCase(), ...roster, ...curMatchTeams]);
+  Object.keys(S.teams || {}).forEach(k => {
+    const up = k.toUpperCase();
+    const hasSavedPit = S.pitScores && S.pitScores[up];
+    if (!keep.has(up) && !hasSavedPit) delete S.teams[k];
+  });
+  save(); solveCurrentStats(); renderTeams(); renderCards();
+  setStatus(`Trimmed roster to ${Object.keys(S.teams).length} teams (SEED + active event).`);
+}
+
+function resetCurrentEventData() {
+  if (!confirm(`Reset all matches & ranking stats for current event (${S.sku})? (Keeps other events, your API token, 0–3 pit scouting, and match log)`)) return;
+  S.matches = S.matches.filter(m => m.eventSku !== S.sku);
+  delete S.eventStats[S.sku];
+  delete S.eventNames[S.sku];
+  S.evName = "Clean Slate (Ready for Sync)";
+  save();
+  setStatus(`Active Event: <span id="evNameDisplay">${S.evName}</span> — Click any team number to view Current Event, All Year, or Excl. Current stats.`, true);
+  solveCurrentStats();
+  renderTeams(); renderSched(); renderCards();
+}
+
+function tab(id, btn) {
+  document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+  document.querySelectorAll(".tbtn").forEach(b => b.classList.remove("active"));
+  document.getElementById("p-" + id).classList.add("active");
+  btn.classList.add("active");
+  if (id === "ranks") {
+    renderEventLeaderboards();
+    refreshLiveRankingsAndSkills();
+  }
+  if (id === "teams") {
+    renderTeams();
+    const nums = getVisibleTeamNums();
+    hydrateTeamNamesAndStats(nums);
+    hydrateEventRankingsAndSkills(nums);
+    if ((teamTableScope === "all" || teamTableScope === "excl") && S.tok) {
+      hydrateSeasonForTeams(nums);
+    }
+  }
+}
+
+function teamBtn(num) {
+  if (!num) return "";
+  const up = String(num).toUpperCase();
+  const isMe = up === String(S.myTeam || "").toUpperCase();
+  return `<button class="tlink${isMe ? " my-team" : ""}" onclick="openTeamModal('${up}')">${up}</button>`;
+}
+
+function computeStatsForScope(scope) {
+  const activeSkuUp = String(S.sku || "").toUpperCase();
+  const seenMatchKeys = new Set();
+  const combinedMatches = [...(S.matches || []), ...(S.seasonMatches || [])].filter(m => {
+    const k = `${String(m.eventSku || activeSkuUp).toUpperCase()}|${m.name}`;
+    if (seenMatchKeys.has(k)) return false;
+    seenMatchKeys.add(k);
+    return true;
+  });
+  const scopeMatches = combinedMatches.filter(m => {
+    const mSku = String(m.eventSku || activeSkuUp).toUpperCase();
+    if (scope === "current") return mSku === activeSkuUp;
+    if (scope === "excl") return mSku !== activeSkuUp;
+    return true;
+  });
+  const sm = scopeMatches.filter(m => m.scored && m.red.length === 2 && m.blue.length === 2);
+
+  const relevantSkus = Object.keys(S.eventStats).filter(evSku => {
+    const evUp = String(evSku || "").toUpperCase();
+    if (scope === "current") return evUp === activeSkuUp;
+    if (scope === "excl") return evUp !== activeSkuUp;
+    return true;
+  });
+
+  const stats = {};
+  Object.keys(S.teams).forEach(num => {
+    const base = S.teams[num];
+    let ap = 0, awp = 0, sp = 0, wins = 0, losses = 0, ties = 0, skillsDriver = 0, skillsProg = 0;
+    let hasEventData = false;
+    relevantSkus.forEach(evSku => {
+      const es = S.eventStats[evSku] && S.eventStats[evSku][num];
+      if (es) {
+        hasEventData = true;
+        ap += es.ap || 0;
+        awp += es.awp || 0;
+        sp += es.sp || 0;
+        wins += es.wins || 0;
+        losses += es.losses || 0;
+        ties += es.ties || 0;
+        skillsDriver = Math.max(skillsDriver, es.skillsDriver || 0);
+        skillsProg = Math.max(skillsProg, es.skillsProg || 0);
+      }
+    });
+    if (!hasEventData && scope === "current" && !sm.length) {
+      stats[num] = {
+        opr: 0, dpr: 0, ccvm: 0,
+        ap: 0, awp: 0, sp: 0,
+        wins: 0, losses: 0, ties: 0,
+        skillsDriver: 0, skillsProg: 0
+      };
+    } else {
+      stats[num] = {
+        opr: 0, dpr: 0, ccvm: 0,
+        ap, awp, sp, wins, losses, ties, skillsDriver, skillsProg
+      };
+    }
+  });
+
+  if (sm.length) {
+    const teamSet = new Set(Object.keys(S.teams));
+    sm.forEach(m => { m.red.forEach(t => teamSet.add(t)); m.blue.forEach(t => teamSet.add(t)); });
+    const ts = Array.from(teamSet), n = ts.length, idx = {};
+    ts.forEach((t, i) => { idx[t] = i; if (!stats[t]) stats[t] = { opr:38, dpr:38, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 }; });
+
+    const A = Array.from({length:n}, () => Array(n).fill(0));
+    const bO = Array(n).fill(0), bD = Array(n).fill(0);
+    for (let i = 0; i < n; i++) A[i][i] = 0.25;
+    sm.forEach(m => {
+      const r = m.red.map(x => idx[x]), b = m.blue.map(x => idx[x]);
+      if (r[0] !== undefined && r[1] !== undefined) r.forEach(i => { r.forEach(j => A[i][j] += 1); bO[i] += m.redScore; bD[i] += m.blueScore; });
+      if (b[0] !== undefined && b[1] !== undefined) b.forEach(i => { b.forEach(j => A[i][j] += 1); bO[i] += m.blueScore; bD[i] += m.redScore; });
+    });
+    const gauss = (M0, rhs) => {
+      const M = M0.map((r, i) => [...r, rhs[i]]);
+      for (let i = 0; i < n; i++) {
+        let mr = i; for (let k = i + 1; k < n; k++) if (Math.abs(M[k][i]) > Math.abs(M[mr][i])) mr = k;
+        [M[i], M[mr]] = [M[mr], M[i]]; if (Math.abs(M[i][i]) < 1e-9) continue;
+        for (let k = i + 1; k < n; k++) { const f = M[k][i] / M[i][i]; for (let j = i; j <= n; j++) M[k][j] -= f * M[i][j]; }
+      }
+      const x = Array(n).fill(0);
+      for (let i = n - 1; i >= 0; i--) { if (Math.abs(M[i][i]) < 1e-9) continue; let s = M[i][n]; for (let j = i + 1; j < n; j++) s -= M[i][j] * x[j]; x[i] = s / M[i][i]; }
+      return x;
+    };
+    const oV = gauss(A, bO), dV = gauss(A, bD);
+    ts.forEach((t, i) => {
+      stats[t].opr = oV[i];
+      stats[t].dpr = dV[i];
+      stats[t].ccvm = oV[i] - dV[i];
+    });
+  }
+
+  return { stats, scopeMatches };
+}
+
+function solveCurrentStats() {
+  currentStats = computeStatsForScope("current").stats;
+}
+
+function getMatchOutcome(m, teamNum) {
+  const isRed = m.red.includes(teamNum);
+  const myA = isRed ? m.red : m.blue;
+  const opA = isRed ? m.blue : m.red;
+  const myDQ = Boolean(m.dq && m.dq.some(d => myA.includes(d)));
+  const opDQ = Boolean(m.dq && m.dq.some(d => opA.includes(d)));
+  const myS = isRed ? m.redScore : m.blueScore;
+  const opS = isRed ? m.blueScore : m.redScore;
+
+  if (myDQ && !opDQ) return { code: "LOSS (DQ)", color: "var(--red)", won: false, tied: false, dqWin: false };
+  if (opDQ && !myDQ) return { code: "WIN (OPP DQ)", color: "var(--green)", won: true, tied: false, dqWin: true };
+  if (myS > opS) return { code: "WIN", color: "var(--green)", won: true, tied: false, dqWin: false };
+  if (myS < opS) return { code: "LOSS", color: "var(--red)", won: false, tied: false, dqWin: false };
+  return { code: "TIE", color: "var(--yellow)", won: false, tied: true, dqWin: false };
+}
+
+function getTeamMetricsForScope(num, scope) {
+  const { stats, scopeMatches } = computeStatsForScope(scope);
+  const base = S.teams[num] || { num, name:"", S:1, T:1, M:1, A:1 };
+  const t = { ...base, ...(stats[num] || { opr:38, dpr:38, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 }) };
+  const played = scopeMatches.filter(m => m.scored && (m.red.includes(num) || m.blue.includes(num)));
+  let w = 0, l = 0, tie = 0, ptsFor = 0, ptsAgainst = 0, highScore = 0;
+
+  let dqWins = 0;
+  played.forEach(m => {
+    const isRed = m.red.includes(num);
+    const myS = isRed ? m.redScore : m.blueScore;
+    const opS = isRed ? m.blueScore : m.redScore;
+    ptsFor += myS; ptsAgainst += opS;
+    if (myS > highScore) highScore = myS;
+    const out = getMatchOutcome(m, num);
+    if (out.won) { w++; if (out.dqWin) dqWins++; }
+    else if (out.tied) tie++;
+    else l++;
+  });
+
+  const totalGames = played.length || ((t.wins || 0) + (t.losses || 0) + (t.ties || 0));
+  const wins = played.length ? w : (t.wins || 0);
+  const losses = played.length ? l : (t.losses || 0);
+  const ties = played.length ? tie : (t.ties || 0);
+
+  const winPct = totalGames > 0 ? Math.round(((wins + ties * 0.5) / totalGames) * 100) : null;
+  const avgScore = played.length > 0 ? (ptsFor / played.length) : null;
+  const apPerMatch = totalGames > 0 ? ((t.ap || 0) / totalGames) : null;
+  const awpRate = totalGames > 0 ? Math.round(((t.awp || 0) / totalGames) * 100) : null;
+  const estAutonWinPct = apPerMatch !== null ? Math.min(100, Math.max(0, Math.round((apPerMatch / 12) * 100))) : null;
+
+  return {
+    t, scopeMatches, played, totalGames, wins, losses, ties,
+    recordStr: totalGames > 0 ? `${wins}-${losses}-${ties}` : "0-0-0", dqWins,
+    winPct, avgScore, highScore, apPerMatch, awpRate, estAutonWinPct
+  };
+}
+
+function setModalScope(sc) {
+  modalScope = sc;
+  if (activeModalTeam) renderTeamModal(activeModalTeam);
+}
+
+function openTeamModal(num) {
+  const up = String(num || "").toUpperCase();
+  const modalEl = document.getElementById("tModal");
+  const isAlreadyOpen = modalEl && modalEl.classList.contains("open");
+  if (isAlreadyOpen && activeModalTeam && activeModalTeam !== up) {
+    modalTeamStack.push(activeModalTeam);
+  } else if (!isAlreadyOpen) {
+    modalTeamStack = [];
+  }
+  activeModalTeam = up;
+  syncModalBackBtn();
+  renderTeamModal(up);
+  modalEl.classList.add("open");
+  if (S.tok) fetchTeamSeasonHistory(up, true);
+}
+
+
+  const eventNameLookupInFlight = new Set();
+  function findEventName(sku, fallbackName) {
+    if (!sku && !fallbackName) return "";
+    const raw = String(sku || "").trim();
+    const up = raw.toUpperCase();
+    const evMap = S.eventNames || {};
+    const direct = evMap[raw] || evMap[up];
+    if (direct && String(direct).trim()) return String(direct).trim();
+    for (const [k, v] of Object.entries(evMap)) {
+      if (String(k || "").toUpperCase() === up && v && String(v).trim()) return String(v).trim();
+    }
+    if (fallbackName && String(fallbackName).trim()) return String(fallbackName).trim();
+    if (up === String(S.sku || "").toUpperCase() && S.evName) return String(S.evName).trim();
+    return "";
+  }
+
+  function eventLabel15(sku, fallbackName) {
+    const name = findEventName(sku, fallbackName);
+    const label = name || String(sku || S.sku || "").trim();
+    if (!label) return "";
+    return label.length > 15 ? label.slice(0, 15) : label;
+  }
+
+  async function hydrateMissingEventNames(skus) {
+    if (!S.tok || !Array.isArray(skus) || !skus.length) return;
+    const missing = Array.from(new Set(
+      skus.map(s => String(s || "").trim().toUpperCase())
+        .filter(up => up && !findEventName(up) && !eventNameLookupInFlight.has(up))
+    ));
+    if (!missing.length) return;
+    missing.forEach(up => eventNameLookupInFlight.add(up));
+    const h = { "Authorization": "Bearer " + S.tok, "Accept": "application/json" };
+    const base = "https://events.vex.com/api/v2";
+    let changed = false;
+    try {
+      for (let i = 0; i < missing.length; i += 15) {
+        const chunk = missing.slice(i, i + 15);
+        const q = chunk.map(s => `sku[]=${encodeURIComponent(s)}`).join("&");
+        const er = await vexFetch(`${base}/events?${q}&per_page=100`, h);
+        if (!er.ok) continue;
+        const ed = await er.json();
+        if (ed && Array.isArray(ed.data)) {
+          ed.data.forEach(ev => {
+            const code = String(ev.sku || ev.code || "").toUpperCase();
+            if (code && ev.name) {
+              S.eventNames[code] = ev.name;
+              if (ev.start || ev.end) {
+                S.eventDates[code] = { start: ev.start || null, end: ev.end || null };
+              }
+              changed = true;
+            }
+          });
+        }
+      }
+    } catch (e) {}
+    missing.forEach(up => eventNameLookupInFlight.delete(up));
+    if (changed) {
+      save();
+      if (activeModalTeam && document.getElementById("tModal").classList.contains("open")) {
+        renderTeamModal(activeModalTeam);
+      }
+    }
+  }
+
+  function parseDateLoose(raw) {
+    if (!raw) return NaN;
+    if (typeof raw === "number") return Number.isFinite(raw) ? raw : NaN;
+    const s = String(raw).trim();
+    if (!s) return NaN;
+    const t = Date.parse(s);
+    if (!Number.isNaN(t)) return t;
+    const m = s.match(/^(\d{4})-(\d{2})-(\d{2})/);
+    if (m) return Date.UTC(+m[1], +m[2] - 1, +m[3]);
+    return NaN;
+  }
+
+  function lookupEventDates(sku) {
+    const raw = String(sku || "").trim();
+    const up = raw.toUpperCase();
+    const map = S.eventDates || {};
+    if (map[up]) return map[up];
+    if (map[raw]) return map[raw];
+    for (const [k, v] of Object.entries(map)) {
+      if (String(k || "").trim().toUpperCase() === up && v) return v;
+    }
+    return {};
+  }
+
+  function matchTimestampMs(m) {
+    const sku = String(m.eventSku || S.sku || "").trim().toUpperCase();
+    const dt = lookupEventDates(sku);
+    const candidates = [
+      m.scheduled,
+      m.date,
+      m.updated,
+      m.started,
+      dt.end,
+      dt.start,
+      sku === String(S.sku || "").trim().toUpperCase() ? (S.evEnd || S.evStart) : ""
+    ];
+    for (const raw of candidates) {
+      const t = parseDateLoose(raw);
+      if (!Number.isNaN(t)) return t;
+    }
+    return 0;
+  }
+
+  function matchNumDesc(name) {
+    const m = String(name || "").match(/(\d+)/);
+    return m ? parseInt(m[1], 10) : 0;
+  }
+  function compareMatchesChronoDesc(a, b) {
+    const ta = matchTimestampMs(a);
+    const tb = matchTimestampMs(b);
+    if (ta && tb && tb !== ta) return tb - ta;
+    if (Boolean(ta) !== Boolean(tb)) return tb ? 1 : -1;
+    const skuA = String(a.eventSku || S.sku || "").trim().toUpperCase();
+    const skuB = String(b.eventSku || S.sku || "").trim().toUpperCase();
+    if (skuA !== skuB) return skuB.localeCompare(skuA);
+    const isElimA = a._type === "Elim" || /^ELIM/i.test(String(a.name || ""));
+    const isElimB = b._type === "Elim" || /^ELIM/i.test(String(b.name || ""));
+    if (isElimA !== isElimB) return isElimA ? -1 : 1;
+    if (isElimA && isElimB) {
+      const ro = elimRoundOrder(b.name) - elimRoundOrder(a.name);
+      if (ro !== 0) return ro;
+    }
+    const mn = matchNumDesc(b.name) - matchNumDesc(a.name);
+    if (mn !== 0) return mn;
+    const idxA = typeof a._seq === "number" ? a._seq : 0;
+    const idxB = typeof b._seq === "number" ? b._seq : 0;
+    return idxA - idxB;
+  }
+
+function renderTeamModal(num) {
+  syncModalBackBtn();
+  document.querySelectorAll("#tModal .sbtn").forEach(b => b.classList.remove("active"));
+  const activeBtn = document.getElementById("tm-sc-" + modalScope);
+  if (activeBtn) activeBtn.classList.add("active");
+
+  const m = getTeamMetricsForScope(num, modalScope);
+  const t = m.t;
+  document.getElementById("tmTitle").textContent = `${t.num} ${t.name ? "— " + t.name : ""}`;
+
+  const evCount = new Set(m.scopeMatches.filter(x => x.red.includes(num) || x.blue.includes(num)).map(x => x.eventSku)).size;
+  const scopeDesc = modalScope === "current"
+    ? `Current Event (${S.sku})`
+    : modalScope === "excl"
+      ? `All Year Excl. Current (${evCount} other event${evCount===1?"":"s"})`
+      : `All Year Combined (${evCount} event${evCount===1?"":"s"})`;
+  document.getElementById("tmScopeTag").textContent = `Showing: ${scopeDesc} • ${m.played.length} scored match${m.played.length===1?"":"es"}`;
+
+  const kpis = [
+    { lbl: "Record", val: m.recordStr, sub: m.dqWins ? `${m.dqWins} via Opp DQ` : "Matches played" },
+    { lbl: "Win %", val: m.winPct !== null ? `${m.winPct}%` : "—", sub: m.totalGames ? `${m.wins}W-${m.losses}L-${m.ties}T` : "No matches yet" },
+    { lbl: "Avg Alliance Score", val: m.avgScore !== null ? m.avgScore.toFixed(1) : "—", sub: m.highScore ? `High: ${m.highScore} pts` : "Pending matches" },
+    { lbl: "OPR / DPR / CCVM", val: `${(t.opr||0).toFixed(1)} / ${(t.dpr||0).toFixed(1)}`, sub: `CCVM: ${(t.ccvm||0) >= 0 ? "+" : ""}${(t.ccvm||0).toFixed(1)}` },
+    { lbl: "Auton Points (AP)", val: `${t.ap || 0} AP`, sub: m.apPerMatch !== null ? `${m.apPerMatch.toFixed(1)} AP/Match (~${m.estAutonWinPct}% Auton Win)` : "No matches yet" },
+    { lbl: "Auton Win Pts (AWP)", val: `${t.awp || 0} AWP`, sub: m.awpRate !== null ? `${m.awpRate}% AWP Rate` : "Pending" },
+    { lbl: "Strength (SP)", val: `${t.sp || 0} SP`, sub: (t.skillsDriver || t.skillsProg) ? `Skills: ${(t.skillsDriver||0)+(t.skillsProg||0)} (D:${t.skillsDriver||0}/P:${t.skillsProg||0})` : "Skills not loaded" }
+  ];
+
+  document.getElementById("tmKpis").innerHTML = kpis.map(k => `
+    <div class="kpi">
+      <div class="kpi-lbl">${k.lbl}</div>
+      <div class="kpi-val">${k.val}</div>
+      <div class="kpi-sub">${k.sub}</div>
+    </div>
+  `).join("");
+
+  let autonSummary = "";
+  if (m.totalGames === 0) {
+    autonSummary = modalScope === "excl"
+      ? `No prior events stored yet for ${t.num}. Click <strong>"Fetch Season History"</strong> above (requires API token) to pull all their 2026–27 V5RC Override events.`
+      : `No completed qualification matches in this scope for ${t.num}. Pit-scouted Auton rating is <strong>${t.A}/3</strong>.`;
+  } else {
+    const ratingLabel = m.estAutonWinPct >= 75 ? "Dominant Auton Routine" : (m.estAutonWinPct >= 45 ? "Competitive Auton Routine" : "Inconsistent / Basic Auton");
+    autonSummary = `<strong>${ratingLabel}:</strong> ${t.num} has earned <strong>${t.ap || 0} AP</strong> across ${m.totalGames} matches (<strong>${m.apPerMatch.toFixed(1)} AP/match</strong>, winning ~<strong>${m.estAutonWinPct}%</strong> of autonomous periods) and secured <strong>${t.awp || 0} AWP</strong> (${m.awpRate}% rate).`;
+  }
+  document.getElementById("tmAutonDetail").innerHTML = autonSummary;
+
+  const keys = [["S","Matchloading"],["T","Toggle Control"],["M","Midfield / Def"],["A","Auton Consist."]];
+  document.getElementById("tmScoutPills").innerHTML = keys.map(([sk, sn]) => `
+    <div class="srow" style="margin:0;">
+      <span>${sn}</span>
+      <div class="pills">${[0,1,2,3].map(v => `<div class="pill ${t[sk]===v?"active":""}" onclick="setT('${t.num}','${sk}',${v});renderTeamModal('${t.num}');">${v}</div>`).join("")}</div>
+    </div>
+  `).join("");
+
+  const activeSkuUp = String(S.sku || "").toUpperCase();
+  const elimScopeMatches = (S.elimMatches || []).filter(em => {
+    const eSku = String(em.eventSku || activeSkuUp).toUpperCase();
+    const inMatch = (em.red || []).includes(num) || (em.blue || []).includes(num);
+    if (!inMatch) return false;
+    if (modalScope === "current") return eSku === activeSkuUp;
+    if (modalScope === "excl") return eSku !== activeSkuUp;
+    return true;
+  });
+
+  let eW = 0, eL = 0, eT = 0, eScored = 0;
+  elimScopeMatches.forEach(em => {
+    if (!em.scored) return;
+    eScored++;
+    const out = getMatchOutcome(em, num);
+    if (out.won) eW++;
+    else if (out.tied) eT++;
+    else eL++;
+  });
+  const elimRecordStr = eScored ? `${eW}-${eL}${eT ? `-${eT}` : ""}` : "—";
+
+  const kpisEl = document.getElementById("tmKpis");
+  if (kpisEl) {
+    kpisEl.innerHTML += `
+      <div class="kpi">
+        <div class="kpi-lbl">Elim Record</div>
+        <div class="kpi-val">${elimRecordStr}</div>
+        <div class="kpi-sub">${elimScopeMatches.length ? `${eScored} scored / ${elimScopeMatches.length} total` : "No elims in scope"}</div>
+      </div>
+    `;
+  }
+
+  const histBody = document.getElementById("tmMatchHistory");
+  function matchNumOf(name) {
+    const m = String(name || "").match(/(\d+)/);
+    return m ? parseInt(m[1], 10) : 0;
+  }
+  function eventGroupKey(x) {
+    const sku = String(x.eventSku || S.sku || "").trim().toUpperCase();
+    const dt = lookupEventDates(sku);
+    const evTs = parseDateLoose(dt.end) || parseDateLoose(dt.start) || matchTimestampMs(x) || 0;
+    const bucket = evTs ? `1|${evTs}` : `0|${sku}`;
+    return `${bucket}|${sku}`;
+  }
+  const qualRows = m.scopeMatches
+    .filter(x => x.red.includes(num) || x.blue.includes(num))
+    .map((x, i) => ({ ...x, _type: "Qual", _seq: i, _isElim: /^ELIM/i.test(String(x.name || "")) }));
+  const elimRows = elimScopeMatches
+    .map((x, i) => ({ ...x, _type: "Elim", _seq: i, _isElim: true }));
+  const combinedRows = [...qualRows, ...elimRows];
+  function eventKeyOnly(row) {
+    const raw = String(row.eventSku || row.eventName || S.sku || "").trim().toUpperCase();
+    return raw.slice(0, 15) || raw;
+  }
+  const groups = new Map();
+  combinedRows.forEach(row => {
+    const ek = eventKeyOnly(row);
+    if (!groups.has(ek)) groups.set(ek, { rows: [], maxTs: 0, sku: String(row.eventSku || S.sku || "").trim().toUpperCase() });
+    const g = groups.get(ek);
+    g.rows.push(row);
+    const dt = lookupEventDates(row.eventSku || S.sku);
+    const ts = parseDateLoose(dt.end) || parseDateLoose(dt.start) || matchTimestampMs(row) || 0;
+    if (ts > g.maxTs) g.maxTs = ts;
+  });
+  const sortedGroupKeys = Array.from(groups.keys()).sort((a, b) => {
+    const ga = groups.get(a), gb = groups.get(b);
+    if (gb.maxTs !== ga.maxTs) return gb.maxTs - ga.maxTs;
+    return gb.sku.localeCompare(ga.sku);
+  });
+  const allTeamMatches = [];
+  sortedGroupKeys.forEach(ek => {
+    const gRows = groups.get(ek).rows;
+    const isElimRow = (r) => r._type === "Elim" || r._isElim || /^ELIM/i.test(String(r.name || ""));
+    const gElims = gRows
+      .filter(r => isElimRow(r))
+      .sort((a, b) => {
+        const ro = elimRoundOrder(b.name) - elimRoundOrder(a.name);
+        if (ro !== 0) return ro;
+        const mn = matchNumOf(b.name) - matchNumOf(a.name);
+        if (mn !== 0) return mn;
+        return a._seq - b._seq;
+      });
+    const gQuals = gRows
+      .filter(r => !isElimRow(r))
+      .sort((a, b) => matchNumOf(b.name) - matchNumOf(a.name) || a._seq - b._seq);
+    allTeamMatches.push(...gElims, ...gQuals);
+  });
+
+  const skusInModal = allTeamMatches.map(x => String(x.eventSku || S.sku || "").trim().toUpperCase()).filter(Boolean);
+  const missingDates = skusInModal.some(s => {
+    const dt = lookupEventDates(s);
+    return !(dt && (dt.end || dt.start));
+  });
+  if (skusInModal.some(s => !findEventName(s)) || missingDates) {
+    hydrateMissingEventNames(skusInModal);
+  }
+  if (!allTeamMatches.length) {
+    histBody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:var(--muted);">No matches in this scope for ${num}.</td></tr>`;
+  } else {
+    histBody.innerHTML = allTeamMatches.map(x => {
+      const isB = x.blue.includes(num);
+      const myA = isB ? x.blue : x.red;
+      const opA = isB ? x.red : x.blue;
+      const pt = myA.find(p => p !== num) || "";
+      const myS = isB ? x.blueScore : x.redScore;
+      const opS = isB ? x.redScore : x.blueScore;
+      let res = `<span class="sub">Upcoming</span>`;
+      if (x.scored) {
+        const out = getMatchOutcome(x, num);
+        res = `<strong style="color:${out.color};">${out.code}</strong>`;
+      }
+      const typeBadge = x._type === "Elim"
+        ? `<span class="badge" style="background:rgba(250,204,21,0.18);color:var(--yellow);margin-right:5px;">ELIM</span>`
+        : "";
+      return `<tr>
+        <td class="sub" title="${(S.eventNames && (S.eventNames[x.eventSku] || S.eventNames[String(x.eventSku||'').toUpperCase()])) || x.eventSku || S.sku}">${eventLabel15(x.eventSku || S.sku)}</td>
+        <td>${typeBadge}<strong>${x.name}</strong></td>
+        <td><span class="badge ${isB?"ally":"opp"}">${isB?"BLUE":"RED"}</span></td>
+        <td>${teamBtn(pt)}</td>
+        <td>${teamBtn(opA[0])} & ${teamBtn(opA[1])}</td>
+        <td>${x.scored ? `${myS} - ${opS}` : "—"}</td>
+        <td>${res}</td>
+      </tr>`;
+    }).join("");
+  }
+}
+
+async function fetchTeamSeasonHistory(teamNum, silent = false) {
+  if (!S.tok) { if (!silent) alert("Paste your VEX Events API v2 Bearer token at the top first."); return; }
+  const btn = document.getElementById("tmFetchBtn");
+  const origTxt = btn.textContent;
+  btn.textContent = "Fetching...";
+  btn.disabled = true;
+
+  const h = { "Authorization": "Bearer " + S.tok, "Accept": "application/json" };
+  const base = "https://events.vex.com/api/v2";
+  try {
+    const tr = await vexFetch(`${base}/teams?number[]=${encodeURIComponent(teamNum)}&program[]=1`, h);
+    if (!tr.ok) throw new Error(`Team lookup HTTP ${tr.status}`);
+    const tj = await tr.json();
+    if (!tj.data || !tj.data.length) throw new Error(`Team ${teamNum} not found`);
+    const tObj = tj.data[0];
+    const tid = tObj.id;
+    const fetchedName = tObj.team_name || tObj.name || "";
+    if (fetchedName) {
+      if (!S.teams[teamNum]) S.teams[teamNum] = { num:teamNum, name:fetchedName, S:1, T:1, M:1, A:1, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 };
+      else S.teams[teamNum].name = fetchedName;
+    }
+
+    const mr = await vexFetch(`${base}/teams/${tid}/matches?season[]=204&round[]=2&per_page=250`, h);
+    await sleep(180);
+    const emr = await vexFetch(`${base}/teams/${tid}/matches?season[]=204&round[]=6&round[]=3&round[]=4&round[]=5&per_page=250`, h);
+    await sleep(180);
+    const rr = await vexFetch(`${base}/teams/${tid}/rankings?season[]=204&per_page=250`, h);
+    await sleep(180);
+    const sr = await vexFetch(`${base}/teams/${tid}/skills?season[]=204&per_page=250`, h);
+    const [mj, emj, rj, sj] = await Promise.all([mr.json(), emr.json(), rr.json(), sr.json()]);
+
+    if (rj.data) rj.data.forEach(r => {
+      const evSku = (r.event && (r.event.code || r.event.sku || r.event.name)) || null;
+      if (!evSku) return;
+      if (!S.eventStats[evSku]) S.eventStats[evSku] = {};
+      S.eventStats[evSku][teamNum] = {
+        ...(S.eventStats[evSku][teamNum] || {}),
+        ap: r.ap || 0,
+        sp: r.sp || 0,
+        wins: r.wins || 0,
+        losses: r.losses || 0,
+        ties: r.ties || 0,
+        awp: Math.max(0, (r.wp || 0) - (r.wins || 0) * 2 - (r.ties || 0))
+      };
+    });
+
+    if (sj.data) sj.data.forEach(sk => {
+      const evSku = (sk.event && (sk.event.code || sk.event.sku || sk.event.name)) || null;
+      if (!evSku) return;
+      if (!S.eventStats[evSku]) S.eventStats[evSku] = {};
+      if (!S.eventStats[evSku][teamNum]) S.eventStats[evSku][teamNum] = {};
+      if (sk.type === "driver") S.eventStats[evSku][teamNum].skillsDriver = Math.max(S.eventStats[evSku][teamNum].skillsDriver || 0, sk.score || 0);
+      if (sk.type === "programming") S.eventStats[evSku][teamNum].skillsProg = Math.max(S.eventStats[evSku][teamNum].skillsProg || 0, sk.score || 0);
+    });
+
+    if (mj.data) {
+      const existingKeys = new Set(S.matches.map(m => `${m.eventSku}|${m.name}`));
+      mj.data.forEach(m => {
+        const evSku = (m.event && (m.event.code || m.event.sku || m.event.name)) || S.sku;
+        const mName = m.name || `Q${m.matchnum}`;
+        const key = `${evSku}|${mName}`;
+        if (!existingKeys.has(key)) {
+          const ra = m.alliances.find(a => a.color === "red") || { teams: [], score: 0 };
+          const ba = m.alliances.find(a => a.color === "blue") || { teams: [], score: 0 };
+          const dqTeams = [
+            ...ra.teams.filter(x => x.dq || x.disqualified).map(x => x.team && x.team.name).filter(Boolean),
+            ...ba.teams.filter(x => x.dq || x.disqualified).map(x => x.team && x.team.name).filter(Boolean)
+          ];
+          if (!S.seasonMatches) S.seasonMatches = [];
+          const sKey = `${evSku}|${mName}`;
+          if (!S.seasonMatches.some(sm => `${sm.eventSku}|${sm.name}` === sKey)) {
+            if (m.event && m.event.name) S.eventNames[String(evSku).toUpperCase()] = m.event.name;
+            if (m.event && (m.event.start || m.event.end)) S.eventDates[String(evSku).toUpperCase()] = { start: m.event.start || null, end: m.event.end || null };
+            S.seasonMatches.push({
+              eventSku: evSku,
+              eventName: (m.event && m.event.name) || "",
+              date: (m.event && (m.event.start || m.event.end)) || m.scheduled || null,
+              name: mName,
+              red: ra.teams.map(x => x.team.name),
+              blue: ba.teams.map(x => x.team.name),
+              redScore: ra.score || 0,
+              blueScore: ba.score || 0,
+              dq: dqTeams,
+              scored: Boolean(m.scored) || (ra.score > 0 || ba.score > 0)
+            });
+          }
+          existingKeys.add(key);
+        }
+      });
+    }
+
+    if (emj && emj.data) {
+      if (!S.elimMatches) S.elimMatches = [];
+      const existingElimKeys = new Set(S.elimMatches.map(em => `${String(em.eventSku || "").toUpperCase()}|${em.name}`));
+      emj.data.forEach(m => {
+        const evSku = extractEventKey(m, String(S.sku || "").toUpperCase());
+        const mName = m.name || `E${m.matchnum}`;
+        const key = `${evSku}|${mName}`;
+        if (!existingElimKeys.has(key)) {
+          const ra = m.alliances.find(a => a.color === "red") || { teams: [], score: 0 };
+          const ba = m.alliances.find(a => a.color === "blue") || { teams: [], score: 0 };
+          const evCodeUp = String(evSku || "").trim().toUpperCase();
+          if (m.event && m.event.name) S.eventNames[evCodeUp] = m.event.name;
+          if (m.event && (m.event.start || m.event.end)) {
+            S.eventDates[evCodeUp] = { start: m.event.start || null, end: m.event.end || null };
+          }
+          S.elimMatches.push({
+            eventSku: evCodeUp,
+            scheduled: m.scheduled || (m.event && (m.event.end || m.event.start)) || null,
+            name: mName,
+            red: ra.teams.map(x => x.team && x.team.name).filter(Boolean),
+            blue: ba.teams.map(x => x.team && x.team.name).filter(Boolean),
+            redScore: ra.score || 0,
+            blueScore: ba.score || 0,
+            scored: Boolean(m.scored) || (ra.score > 0 || ba.score > 0)
+          });
+          existingElimKeys.add(key);
+        }
+      });
+    }
+
+    save();
+    solveCurrentStats();
+    renderTeams();
+    renderSched();
+    renderTeamModal(teamNum);
+    btn.textContent = "Season Synced!";
+    setTimeout(() => { btn.textContent = origTxt; btn.disabled = false; }, 1800);
+  } catch (e) {
+    if (!silent) alert(`Season fetch failed (${e.message}). If CORS blocks direct API calls, use Quick Paste Import with a different SKU.`);
+    btn.textContent = origTxt;
+    btn.disabled = false;
+  }
+}
+
+function renderCards() {
+  const el = document.getElementById("cards"); el.innerHTML = "";
+  const keys = [["S","Matchloading"],["T","Toggle Control"],["M","Midfield / Def"],["A","Auton Consist."]];
+  Object.entries(S.prof).forEach(([k, p]) => {
+    const isMe = k === "me", lk = isMe && S.locked;
+    const opts = `<option value="">-- Custom --</option>` + Object.values(S.teams).sort((a,b)=>a.num.localeCompare(b.num))
+      .map(t => `<option value="${t.num}" ${p.team===t.num?"selected":""}>${t.num} ${t.name}</option>`).join("");
+    const rows = keys.map(([sk, sn]) => `<div class="srow"><span>${sn}</span><div class="pills">${
+      [0,1,2,3].map(v => `<div class="pill ${p[sk]===v?"active":""} ${lk?"locked":""}" onclick="setP('${k}','${sk}',${v})">${v}</div>`).join("")
+    }</div></div>`).join("");
+    const ctrl = isMe
+      ? `<button class="sec" style="padding:2px 7px;font-size:0.74rem;" onclick="S.locked=!S.locked;save();renderCards();">${lk?"🔒 Locked":"🔓 Unlocked"}</button>`
+      : `<select style="padding:2px 5px;font-size:0.76rem;max-width:125px;" onchange="pickT('${k}',this.value)">${opts}</select>`;
+    const titleHtml = p.team ? `${p.lbl.split("(")[0].trim()} (${teamBtn(p.team)})` : p.lbl;
+    el.innerHTML += `<div class="card"><div class="chead"><span><span class="badge ${p.b}">${p.b.toUpperCase()}</span> ${titleHtml}</span>${ctrl}</div>${rows}</div>`;
+  });
+  calcStrat();
+}
+
+function setP(k, sk, v) {
+  if (k === "me" && S.locked) return;
+  S.prof[k][sk] = v;
+  if (S.prof[k].team && S.teams[S.prof[k].team]) S.teams[S.prof[k].team][sk] = v;
+  save(); renderCards(); renderTeams(); renderSched();
+}
+
+function pickT(k, num) {
+  S.prof[k].team = num;
+  if (num && S.teams[num]) { const t = S.teams[num]; S.prof[k].S=t.S; S.prof[k].T=t.T; S.prof[k].M=t.M; S.prof[k].A=t.A; }
+  save(); renderCards();
+}
+
+function calcStrat() {
+  const { me, pt, opp1: o1, opp2: o2 } = S.prof;
+  const aT = Math.max(me.T, pt.T), aS = Math.max(me.S, pt.S), oT = Math.max(o1.T, o2.T), oS = Math.max(o1.S, o2.S), oM = Math.max(o1.M, o2.M);
+  const oppScouted = (o1.S + o1.T + o1.M + o1.A + o2.S + o2.T + o2.M + o2.A) > 0;
+  const allyToggleDepth = (me.T || 0) + (pt.T || 0);
+  let mix, mixD, who, whoD, tog, togD, wk, wkD;
+  if (!oppScouted) { mix = "All Alliance Pins (100% Red/Blue)"; mixD = "Opponents are unscouted (all zeros) — lock in safe alliance-colored halves until toggle ratings are confirmed."; }
+  else if (aT >= 3 && allyToggleDepth >= 5 && oT === 0) { mix = "All Yellow Pins (100% Yellows)"; mixD = "Dominant alliance toggle depth vs confirmed zero opponent toggle control protects 10-pt owned yellow halves."; }
+  else if (oT >= aT || allyToggleDepth < 3 || aT <= 1 || oT - aT >= 2) { mix = "All Alliance Pins (100% Red/Blue)"; mixD = "Toggles are contested or alliance depth is thin — lock in safe 5-pt alliance-colored halves."; }
+  else if (aS <= 1 && pt.S <= 1) { mix = "Alliance-Biased Mix (~80% Alliance / 20% Yellow)"; mixD = "Conservative speed; keep almost all pins alliance-colored and cap only 1–2 yellows if clean."; }
+  else { mix = "Alliance-Biased Mix (~70% Alliance / 30% Yellow)"; mixD = "Build a 5-pt alliance baseline first, then add at most 2–3 yellow pins only if toggle control holds."; }
+
+  if (me.S >= 2 && pt.S >= 2) { who = "Split Matchloads (Both Robots)"; whoD = "10565A cycles 5–6 yellow/mixed pins; partner cycles 4–5 alliance pins in second lane."; }
+  else if (pt.S > me.S) { who = "Partner Primary Loader (10565A Side-Toggles)"; whoD = "Give faster partner main loader (~7–8 pins). 10565A scores loose pins and hunts toggles."; }
+  else { who = "10565A Primary Loader (~7–8 Pins = 75%)"; whoD = "10565A runs main loader cycle. Partner feeds loose pins and parks in Midfield at 0:10."; }
+
+  if (oS >= 2 && oT >= 1) { tog = "YES — Late Drive-By Side-Toggle Snipe (Last 10–12s)"; togD = "Wait until final 10s; use side-toggler for a fast drive-by flip without stopping."; }
+  else if (oS >= 2) { tog = "CONDITIONAL — Snipe Only If 3+ Yellows Stacked"; togD = "Opponents likely load alliance pins; only hit their toggle if they stack yellows."; }
+  else { tog = "NO — Protect Home Quadrant & Claim Midfield Park"; togD = "40-pt auton + home stacks win safely. Secure home toggle at 0:10 and park (+8 pts)."; }
+
+  const s1 = o1.S+o1.T+o1.M+o1.A, s2 = o2.S+o2.T+o2.M+o2.A;
+  if (Math.abs(s1-s2) >= 3) {
+    const hi = s1>s2?(o1.team||"Opp 1"):(o2.team||"Opp 2"), lo = s1>s2?(o2.team||"Opp 2"):(o1.team||"Opp 1");
+    wk = `Isolate ${hi} / Exploit ${lo}`; wkD = `Target ${hi}'s toggle late while avoiding Midfield collisions with ${lo}.`;
+  } else if (oM >= 3 && me.M <= 1) { wk = "Avoid Midfield Pushing Wars (4-Motor Drive)"; wkD = "Stay in outer lanes and slip into Midfield in the final 5s for +8 park points."; }
+  else { wk = "Out-Execute in Auton (40 pts) & Endgame"; wkD = "Use 90%-consistent 40-pt auton for Bonus + AWP, then play clean cycles."; }
+
+  document.getElementById("oMix").textContent = mix; document.getElementById("oMixD").textContent = mixD;
+  document.getElementById("oWho").textContent = who; document.getElementById("oWhoD").textContent = whoD;
+  document.getElementById("oTog").textContent = tog; document.getElementById("oTogD").textContent = togD;
+  document.getElementById("oWeak").textContent = wk; document.getElementById("oWeakD").textContent = wkD;
+  document.getElementById("oMy").textContent = me.S >= pt.S ? "40-Pt Auton + Primary Loader + Late Side-Toggle Sniper" : "40-Pt Auton + Side-Toggle Guardian & Snipe";
+  document.getElementById("oMyD").textContent = "Score 40-pt auton for AWP/Bonus, cycle cleanly without 5-motor pins, and side-toggle snipe at 0:10.";
+  document.getElementById("oPt").textContent = pt.S > me.S ? "Primary High-Speed Stacker" : "Clear Loader Lane, Feed Loose Pins & Midfield Park (+8)";
+  document.getElementById("oPtD").textContent = pt.S > me.S ? "Full priority on main loader while 10565A guards toggles." : "Keep loader lane open, feed loose pins, and park in Midfield at 0:10.";
+  updateStrategyVisibility();
+}
+
+function isTeamAtCurrentEvent(teamNum = S.myTeam) {
+  const up = String(teamNum || "").toUpperCase();
+  const roster = (S.eventRosters && S.eventRosters[S.sku]) || [];
+  if (roster.length) return roster.map(x => String(x).toUpperCase()).includes(up);
+  const curMatches = (S.matches || []).filter(m => m.eventSku === S.sku);
+  if (curMatches.length) return curMatches.some(m => [...(m.red||[]), ...(m.blue||[])].map(x => String(x).toUpperCase()).includes(up));
+  return true;
+}
+
+function updateStrategyVisibility() {
+  const attending = isTeamAtCurrentEvent(S.myTeam);
+  const banner = document.getElementById("nonAttendingBanner");
+  const content = document.getElementById("stratContent");
+  if (banner) banner.style.display = attending ? "none" : "block";
+  if (content) content.style.display = attending ? "block" : "none";
+}
+
+function clampProb(p) {
+  return Math.max(4, Math.min(96, Math.round(p)));
+}
+
+function teamStrengthScore(n) {
+  const scoredCount = S.matches.filter(m => m.eventSku === S.sku && m.scored).length;
+  const base = S.teams[n] || { S:1.5, T:1.5, M:1.5, A:1.5 };
+  const stObj = currentStats[n] || {};
+  const hasStats = Boolean((stObj.opr || stObj.dpr || stObj.ap || stObj.awp || stObj.sp || stObj.wins || stObj.losses));
+  const pit = base.S*4.5 + base.T*4 + base.M*2.5 + base.A*4;
+  if (!hasStats) return pit;
+  const opr = stObj.opr || 0;
+  const dpr = stObj.dpr || 0;
+  const ccvm = (stObj.ccvm !== undefined ? stObj.ccvm : (opr - dpr));
+  const games = (stObj.wins || 0) + (stObj.losses || 0) + (stObj.ties || 0);
+  const winRate = games > 0 ? ((stObj.wins || 0) + (stObj.ties || 0) * 0.5) / games : 0.5;
+  const statScore = 38 + ccvm * 0.45 + opr * 0.22 + (winRate - 0.5) * 26 + (stObj.awp || 0) * 2.5 + Math.min(18, (stObj.sp || 0) * 0.008);
+  const w = Math.min(0.85, 0.35 + scoredCount / 25);
+  return pit * (1 - w) + statScore * w;
+}
+
+function teamSoloWinProb(num) {
+  const score = teamStrengthScore(num);
+  return clampProb(100 / (1 + Math.exp(-(score - 44) / 22)));
+}
+
+function elimRoundOrder(name) {
+  const s = String(name || "").toUpperCase().trim();
+  if (/\b(R16|16|ROUND OF 16)\b/.test(s) || s.startsWith("R16") || s.startsWith("16")) return 1;
+  if (/\b(QF|Q|QUARTER)\b/.test(s) || s.startsWith("QF")) return 2;
+  if (/\b(SF|S|SEMI)\b/.test(s) || s.startsWith("SF")) return 3;
+  if (/\b(F|FINAL|FINALS)\b/.test(s) || s.startsWith("F")) return 4;
+  return 5;
+}
+
+function renderElims() {
+  const tb = document.getElementById("elimBody");
+  if (!tb) return;
+  const elims = (S.elimMatches || [])
+    .filter(m => m.eventSku === S.sku)
+    .slice()
+    .sort((a, b) => elimRoundOrder(a.name) - elimRoundOrder(b.name) || String(a.name).localeCompare(String(b.name)));
+  const note = document.getElementById("elimStatusNote");
+  if (note) note.textContent = elims.length ? `${elims.length} elim matches loaded (R16–Finals) for ${S.sku}` : `No elim matches posted yet for ${S.sku} (includes R16 when available)`;
+  if (!elims.length) {
+    tb.innerHTML = `<tr><td colspan="6" style="text-align:center;color:var(--muted);padding:14px;">No R16 / elimination matches available yet for ${S.sku}.</td></tr>`;
+    return;
+  }
+  tb.innerHTML = elims.map(m => {
+    const rp = winProb(m.red, m.blue);
+    const bp = 100 - rp;
+    const redWon = m.scored && m.redScore > m.blueScore;
+    const blueWon = m.scored && m.blueScore > m.redScore;
+    const redProjectedWin = redWon && rp >= 50;
+    const blueProjectedWin = blueWon && (100 - rp) > rp;
+    const redFav = !m.scored && rp >= 50;
+    const blueFav = !m.scored && bp > rp;
+    const anyProjectedWin = redProjectedWin || blueProjectedWin;
+    const sc = m.scored
+      ? `<div class="cell-flex"><span class="cell-main"><b>${m.redScore}-${m.blueScore}</b></span>${anyProjectedWin ? `<span class="proj-badge" title="Projected winner before match">(P)</span>` : ""}</div>`
+      : `<span class="sub">Upcoming</span>`;
+    const meUp = String(S.myTeam || "").toUpperCase();
+    const isRedMe = (m.red || []).map(x => String(x).toUpperCase()).includes(meUp);
+    const isBlueMe = (m.blue || []).map(x => String(x).toUpperCase()).includes(meUp);
+    const redCell = `<div class="cell-flex"><span class="cell-main">${teamBtn(m.red[0])} & ${teamBtn(m.red[1])}${redWon ? `<span class="win-tag">${isRedMe ? "WIN" : "WINNER"}</span>` : ""}</span></div>`;
+    const blueCell = `<div class="cell-flex"><span class="cell-main">${teamBtn(m.blue[0])} & ${teamBtn(m.blue[1])}${blueWon ? `<span class="win-tag">${isBlueMe ? "WIN" : "WINNER"}</span>` : ""}</span></div>`;
+    const rProb = `<span class="prob-pill ${redWon || redFav ? "fav" : "dog"}">${redWon ? "★ " : ""}${rp}% Red</span>`;
+    const bProb = `<span class="prob-pill ${blueWon || blueFav ? "fav" : "dog"}">${blueWon ? "★ " : ""}${bp}% Blue</span>`;
+    return `<tr>
+      <td><b>${m.name}</b></td>
+      <td class="${redWon ? "win-side" : ""}">${redCell}</td>
+      <td class="${blueWon ? "win-side" : ""}">${blueCell}</td>
+      <td>${sc}</td>
+      <td>${rProb}</td>
+      <td>${bProb}</td>
+    </tr>`;
+  }).join("");
+}
+
+function winProb(red, blue) {
+  const rTeams = (red || []).filter(Boolean);
+  const bTeams = (blue || []).filter(Boolean);
+  if (!rTeams.length && !bTeams.length) return 50;
+  const rScore = rTeams.reduce((a, n) => a + teamStrengthScore(n), 0) / Math.max(1, rTeams.length);
+  const bScore = bTeams.reduce((a, n) => a + teamStrengthScore(n), 0) / Math.max(1, bTeams.length);
+  const diff = (rScore - bScore) * 2;
+  return clampProb(100 / (1 + Math.exp(-diff / 28)));
+}
+
+function renderSched() {
+  const tb = document.getElementById("schedBody"), me = S.myTeam;
+  const curMatches = S.matches.filter(m => m.eventSku === S.sku);
+  const rel = curMatches.filter(m => m.red.includes(me) || m.blue.includes(me));
+  renderElims();
+  const note = document.getElementById('schedScopeNote');
+  const attending = isTeamAtCurrentEvent(S.myTeam);
+  const myOnly = Boolean(document.getElementById("chkMyTeamOnly") && document.getElementById("chkMyTeamOnly").checked);
+  const list = myOnly ? rel : curMatches;
+  if (note) note.textContent = myOnly
+    ? `${S.sku} • Showing ${list.length} of ${curMatches.length} qual matches involving ${me}`
+    : `${S.sku} • Showing all ${list.length} qual matches${attending ? ` (${me} attending)` : " (Observer Mode)"}`;
+  const h1 = document.getElementById("hdrCol1");
+  const h2 = document.getElementById("hdrCol2");
+  if (!isEventActiveNow(S.sku)) { tb.innerHTML = `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:18px;">${S.sku} is not currently active — current event data is hidden.</td></tr>`; return; }
+  if (!list.length) { tb.innerHTML = `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:18px;">No matches loaded for ${S.sku} yet.</td></tr>`; return; }
+
+  const anyMyBlue = rel.some(m => m.blue.includes(me));
+  if (h1) h1.textContent = "Red";
+  if (h2) h2.textContent = "Blue";
+
+  tb.innerHTML = list.map(m => {
+    const isB = m.blue.includes(me), isR = m.red.includes(me);
+    const myA = isB ? m.blue : m.red, opA = isB ? m.red : m.blue;
+    const pt = myA.find(x => x !== me) || myA[1] || "";
+    const rp = winProb(m.red, m.blue);
+    const bp = 100 - rp;
+    const dqTag = (m.dq && m.dq.length) ? ` <span class="badge opp" title="DQ: ${m.dq.join(", ")}">DQ</span>` : "";
+    const redWon = m.scored && m.redScore > m.blueScore;
+    const blueWon = m.scored && m.blueScore > m.redScore;
+    const redProjectedWin = redWon && rp >= 50;
+    const blueProjectedWin = blueWon && bp > rp;
+    const sc = m.scored
+      ? `<b>${m.redScore}-${m.blueScore}</b>${dqTag}`
+      : `<span class="sub">Upcoming</span>`;
+    const redFav = !m.scored && rp >= 50;
+    const blueFav = !m.scored && bp > rp;
+
+    // Column 1 is always Red (10565A's partner/alliance when Red, or opponent alliance when 10565A is Blue).
+    // Column 2 is always Blue (10565A's alliance when Blue, or opponents when 10565A is Red).
+    const redTag = (redWon && isR) ? `<span class="win-tag">WIN</span>` : "";
+    const blueTag = (blueWon && isB) ? `<span class="win-tag">WIN</span>` : "";
+    const redMain = (isR ? `${teamBtn(me)} & ${teamBtn(pt)}` : `${teamBtn(m.red[0])} & ${teamBtn(m.red[1])}`) + redTag;
+    const blueMain = (isB ? `${teamBtn(me)} & ${teamBtn(pt)}` : `${teamBtn(m.blue[0])} & ${teamBtn(m.blue[1])}`) + blueTag;
+    const redBadge = redProjectedWin ? `<span class="proj-badge" title="Red projected to win and won">(P)</span>` : "";
+    const blueBadge = blueProjectedWin ? `<span class="proj-badge" title="Blue projected to win and won">(P)</span>` : "";
+    const redCell = `<div class="cell-flex"><span class="cell-main">${redMain}</span>${redBadge}</div>`;
+    const blueCell = `<div class="cell-flex"><span class="cell-main">${blueMain}</span>${blueBadge}</div>`;
+    const rProb = `<span class="prob-pill ${redWon || redFav ? "fav" : "dog"}">${redWon ? "★ " : ""}${rp}% Red</span>`;
+    const bProb = `<span class="prob-pill ${blueWon || blueFav ? "fav" : "dog"}">${blueWon ? "★ " : ""}${bp}% Blue</span>`;
+    return `<tr><td><b>${m.name}</b></td><td><span class="badge ${isB?"ally":"opp"}">${isR||isB?(isB?"BLUE":"RED"):"ALL"}</span></td>
+      <td class="${redWon ? "win-side" : ""}">${redCell}</td><td class="${blueWon ? "win-side" : ""}">${blueCell}</td><td>${sc}</td>
+      <td>${rProb}</td><td>${bProb}</td>
+      <td><button class="sec" style="padding:3px 8px;font-size:0.75rem;" onclick="loadM('${m.name}','${pt}','${opA[0]||""}','${opA[1]||""}')">Load Plan</button></td></tr>`;
+  }).join("");
+}
+
+function loadM(mn, pt, o1, o2) {
+  S.curM = mn; pickT("pt", pt); pickT("opp1", o1); pickT("opp2", o2);
+  document.querySelectorAll(".tbtn")[0].click();
+}
+
+let eventOnlyTeams = true;
+let teamTableScope = "current";
+
+let autoHydratedSeasonScope = {};
+
+function setTeamTableScope(sc) {
+  teamTableScope = sc;
+  ["all", "current", "excl"].forEach(k => {
+    const b = document.getElementById("tbl-sc-" + k);
+    if (b) b.classList.toggle("active", k === sc);
+  });
+  renderTeams();
+  if ((sc === "all" || sc === "excl") && S.tok) {
+    const nums = getVisibleTeamNums();
+    const key = `${S.sku}|${nums.length}`;
+    if (!autoHydratedSeasonScope[key]) {
+      autoHydratedSeasonScope[key] = true;
+      hydrateSeasonForTeams(nums);
+    }
+  }
+}
+
+function extractEventKey(obj, fallback = null) {
+  if (!obj) return fallback;
+  const ev = obj.event || obj;
+  const raw = (ev && (ev.code || ev.sku || ev.id)) || fallback;
+  return raw ? String(raw).toUpperCase() : null;
+}
+
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+const apiCache = new Map();
+async function vexFetch(url, headers, maxRetries = 4) {
+  if (apiCache.has(url)) {
+    const cached = apiCache.get(url);
+    return { ok: true, status: 200, json: async () => cached, fromCache: true };
+  }
+  let attempt = 0;
+  while (true) {
+    const res = await fetch(url, { headers });
+    if (res.status !== 429) {
+      if (res.ok) {
+        try {
+          const clone = res.clone();
+          const data = await clone.json();
+          apiCache.set(url, data);
+        } catch (e) {}
+      }
+      return res;
+    }
+    attempt++;
+    if (attempt > maxRetries) return res;
+    const ra = res.headers.get("Retry-After");
+    const waitMs = ra ? Math.min(15000, Math.max(800, Number(ra) * 1000 || 1200 * attempt)) : Math.min(12000, 900 * Math.pow(2, attempt - 1) + Math.floor(Math.random() * 400));
+    setStatus(`VEX API rate limit (HTTP 429) — retrying in ${(waitMs / 1000).toFixed(1)}s (${attempt}/${maxRetries})...`);
+    await sleep(waitMs);
+  }
+}
+
+
+async function hydrateSeasonForTeams(nums) {
+  if (!S.tok || !nums || !nums.length) return;
+  const h = { "Authorization": "Bearer " + S.tok, "Accept": "application/json" };
+  const base = "https://events.vex.com/api/v2";
+  const list = Array.from(new Set(nums.map(n => String(n).toUpperCase()).filter(Boolean)));
+  const note = document.getElementById("teamScopeNote");
+  if (note) note.textContent = `Loading season history for ${list.length} teams (0/${list.length})...`;
+
+  let done = 0;
+  let cursor = 0;
+  const concurrency = 2;
+  let rateLimited = false;
+  async function worker() {
+    while (cursor < list.length) {
+      const teamNum = list[cursor++];
+      try {
+        const tr = await vexFetch(`${base}/teams?number[]=${encodeURIComponent(teamNum)}&program[]=1`, h);
+        if (tr.ok) {
+          const tj = await tr.json();
+          const tObj = tj.data && tj.data[0];
+          if (tObj) {
+            const tid = tObj.id;
+            const fetchedName = tObj.team_name || tObj.name || "";
+            if (fetchedName) {
+              if (!S.teams[teamNum]) S.teams[teamNum] = { num:teamNum, name:fetchedName, S:1, T:1, M:1, A:1, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 };
+              else S.teams[teamNum].name = fetchedName;
+            }
+            const mr = await vexFetch(`${base}/teams/${tid}/matches?season[]=204&round[]=2&per_page=250`, h);
+            await sleep(180);
+            const rr = await vexFetch(`${base}/teams/${tid}/rankings?season[]=204&per_page=250`, h);
+            await sleep(180);
+            const sr = await vexFetch(`${base}/teams/${tid}/skills?season[]=204&per_page=250`, h);
+            const [mj, rj, sj] = await Promise.all([
+              mr.ok ? mr.json() : { data: [] },
+              rr.ok ? rr.json() : { data: [] },
+              sr.ok ? sr.json() : { data: [] }
+            ]);
+            if (rj.data) rj.data.forEach(r => {
+              const evSku = extractEventKey(r);
+              if (!evSku) return;
+              if (!S.eventStats[evSku]) S.eventStats[evSku] = {};
+              S.eventStats[evSku][teamNum] = {
+                ...(S.eventStats[evSku][teamNum] || {}),
+                ap: r.ap || 0, sp: r.sp || 0, wins: r.wins || 0, losses: r.losses || 0, ties: r.ties || 0,
+                awp: Math.max(0, (r.wp || 0) - (r.wins || 0) * 2 - (r.ties || 0))
+              };
+            });
+            if (sj.data) sj.data.forEach(sk => {
+              const evSku = extractEventKey(sk);
+              if (!evSku) return;
+              if (!S.eventStats[evSku]) S.eventStats[evSku] = {};
+              if (!S.eventStats[evSku][teamNum]) S.eventStats[evSku][teamNum] = {};
+              if (sk.type === "driver") S.eventStats[evSku][teamNum].skillsDriver = Math.max(S.eventStats[evSku][teamNum].skillsDriver || 0, sk.score || 0);
+              if (sk.type === "programming") S.eventStats[evSku][teamNum].skillsProg = Math.max(S.eventStats[evSku][teamNum].skillsProg || 0, sk.score || 0);
+            });
+            if (mj.data) {
+              if (!S.seasonMatches) S.seasonMatches = [];
+              mj.data.forEach(m => {
+                const evSku = extractEventKey(m, String(S.sku || "").toUpperCase());
+                const mName = m.name || `Q${m.matchnum}`;
+                const sKey = `${evSku}|${mName}`;
+                if (!S.seasonMatches.some(sm => `${String(sm.eventSku||"").toUpperCase()}|${sm.name}` === sKey)) {
+                  const ra = m.alliances.find(a => a.color === "red") || { teams: [], score: 0 };
+                  const ba = m.alliances.find(a => a.color === "blue") || { teams: [], score: 0 };
+                  const dqTeams = [
+                    ...ra.teams.filter(x => x.dq || x.disqualified).map(x => x.team && x.team.name).filter(Boolean),
+                    ...ba.teams.filter(x => x.dq || x.disqualified).map(x => x.team && x.team.name).filter(Boolean)
+                  ];
+                  S.seasonMatches.push({
+                    eventSku: evSku, name: mName,
+                    red: ra.teams.map(x => x.team && x.team.name).filter(Boolean),
+                    blue: ba.teams.map(x => x.team && x.team.name).filter(Boolean),
+                    redScore: ra.score || 0, blueScore: ba.score || 0, dq: dqTeams,
+                    scored: Boolean(m.scored) || (ra.score > 0 || ba.score > 0)
+                  });
+                }
+              });
+            }
+          }
+        }
+      } catch (e) {}
+      done++;
+      await sleep(150);
+      if (note && done % 4 === 0) note.textContent = `Loading season history for ${list.length} teams (${done}/${list.length})...`;
+    }
+  }
+
+  await Promise.all(Array.from({ length: Math.min(concurrency, list.length) }, worker));
+  save();
+  solveCurrentStats();
+  renderTeams();
+  if (note) note.textContent = "TrueSkill is estimated from W/L/T & margin (no official VEX API TrueSkill endpoint).";
+}
+
+function clearTeamFilters() {
+  ["fltTeamNum","fltTeam","fltMinOpr","fltMaxDpr","fltMinCcvm","fltMinSp","fltMinTs","fltMinAw"].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.value = "";
+  });
+  const sortEl = document.getElementById("teamSortBy");
+  if (sortEl) sortEl.value = "ccvm";
+  renderTeams();
+}
+
+function computeTrueSkill(met, t) {
+  const n = met.totalGames || 0;
+  if (!n) return 25.0;
+  const winRate = (met.wins + met.ties * 0.5) / n;
+  const ccvmAdj = Math.max(-12, Math.min(12, (t.ccvm || 0) / 8));
+  const conf = Math.min(1, n / 12);
+  return +(25 + (winRate - 0.5) * 22 * conf + ccvmAdj * 0.65).toFixed(1);
+}
+
+function toggleEventOnly() {
+  eventOnlyTeams = !eventOnlyTeams;
+  const b = document.getElementById("btnEventOnly");
+  if (b) {
+    b.classList.toggle("active", eventOnlyTeams);
+    b.textContent = eventOnlyTeams ? "Current Event Only" : "Showing All Teams";
+  }
+  renderTeams();
+}
+
+function getVisibleTeamNums() {
+  const roster = (S.eventRosters && S.eventRosters[S.sku]) || [];
+  const curMatchTeams = (S.matches || []).filter(m => m.eventSku === S.sku).flatMap(m => [...(m.red || []), ...(m.blue || [])]);
+  const curStatTeams = Object.keys((S.eventStats && S.eventStats[S.sku]) || {});
+  const eventStatNums = Object.values(S.eventStats || {}).flatMap(evMap => evMap ? Object.keys(evMap) : []);
+  let baseNums;
+  if (eventOnlyTeams) {
+    if (roster.length) baseNums = roster;
+    else if (curMatchTeams.length || curStatTeams.length) baseNums = [...curMatchTeams, ...curStatTeams];
+    else baseNums = Object.keys(SEED);
+  } else {
+    baseNums = [...Object.keys(SEED), ...Object.keys(S.teams || {}), ...eventStatNums, ...(S.matches || []).flatMap(m => [...(m.red || []), ...(m.blue || [])])];
+  }
+  return Array.from(new Set(baseNums.map(n => String(n).toUpperCase()).filter(Boolean)));
+}
+
+function renderTeams() {
+  const tb = document.getElementById("teamBody");
+  const allNums = new Set(getVisibleTeamNums());
+  allNums.forEach(num => {
+    if (!S.teams[num]) {
+      S.teams[num] = SEED[num]
+        ? JSON.parse(JSON.stringify(SEED[num]))
+        : { num, name:"", S:1, T:1, M:1, A:1, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 };
+    }
+  });
+
+  const scopeStats = computeStatsForScope(teamTableScope).stats;
+  const qTeamNum = ((document.getElementById("fltTeamNum") && document.getElementById("fltTeamNum").value) || "").trim().toUpperCase();
+  const qTeam = ((document.getElementById("fltTeam") && document.getElementById("fltTeam").value) || "").trim().toUpperCase();
+  const minOpr = parseFloat(document.getElementById("fltMinOpr")?.value);
+  const maxDpr = parseFloat(document.getElementById("fltMaxDpr")?.value);
+  const minCcvm = parseFloat(document.getElementById("fltMinCcvm")?.value);
+  const minSp = parseFloat(document.getElementById("fltMinSp")?.value);
+  const minTs = parseFloat(document.getElementById("fltMinTs")?.value);
+  const minAw = parseFloat(document.getElementById("fltMinAw")?.value);
+  const sortBy = document.getElementById("teamSortBy")?.value || "ccvm";
+
+  const activeCols = new Set();
+  if (qTeamNum) activeCols.add("num");
+  if (qTeam) { activeCols.add("num"); activeCols.add("name"); }
+  if (!Number.isNaN(minOpr)) activeCols.add("opr");
+  if (!Number.isNaN(maxDpr)) activeCols.add("dpr");
+  if (!Number.isNaN(minCcvm)) activeCols.add("ccvm");
+  if (!Number.isNaN(minSp)) activeCols.add("sp");
+  if (!Number.isNaN(minTs)) activeCols.add("trueskill");
+  if (!Number.isNaN(minAw)) activeCols.add("autonWinPct");
+  if (!activeCols.size && sortBy) activeCols.add(sortBy);
+
+  const colOrder = ["num","name","record","winPct","avgScore","estWin","S","T","M","A","opr","dpr","ccvm","sp","trueskill","autonWinPct","ap","awp"];
+  const theadRow = document.querySelector("#p-teams thead tr");
+  if (theadRow) {
+    Array.from(theadRow.children).forEach((th, i) => {
+      const key = colOrder[i];
+      th.classList.toggle("flt-col", Boolean(key && activeCols.has(key)));
+    });
+  }
+
+  let rows = Array.from(allNums).map(num => {
+    const st = scopeStats[num] || {};
+    const t = { ...S.teams[num], ...st };
+    const met = getTeamMetricsForScope(num, teamTableScope);
+    const trueskill = computeTrueSkill(met, t);
+    const autonWinPct = met.estAutonWinPct !== null ? met.estAutonWinPct : 0;
+    return { t, met, trueskill, autonWinPct };
+  });
+
+  rows = rows.filter(({ t, trueskill, autonWinPct }) => {
+    if (qTeamNum && !t.num.toUpperCase().includes(qTeamNum)) return false;
+    if (qTeam && !t.num.toUpperCase().includes(qTeam) && !String(t.name || "").toUpperCase().includes(qTeam)) return false;
+    if (!Number.isNaN(minOpr) && (t.opr || 0) < minOpr) return false;
+    if (!Number.isNaN(maxDpr) && (t.dpr || 0) > maxDpr) return false;
+    if (!Number.isNaN(minCcvm) && (t.ccvm || 0) < minCcvm) return false;
+    if (!Number.isNaN(minSp) && (t.sp || 0) < minSp) return false;
+    if (!Number.isNaN(minTs) && trueskill < minTs) return false;
+    if (!Number.isNaN(minAw) && autonWinPct < minAw) return false;
+    return true;
+  });
+
+  const allTimeStats = computeStatsForScope("all").stats;
+  const hasAllTimeData = (num, met) => {
+    const allMet = teamTableScope === "all" ? met : getTeamMetricsForScope(num, "all");
+    const st = allTimeStats[num] || {};
+    return (
+      allMet.totalGames > 0 ||
+      allMet.played.length > 0 ||
+      (st.ap || 0) > 0 ||
+      (st.awp || 0) > 0 ||
+      (st.sp || 0) > 0 ||
+      (st.skillsDriver || 0) > 0 ||
+      (st.skillsProg || 0) > 0
+    );
+  };
+
+  const sortRows = (arr) => arr.sort((a, b) => {
+    if (sortBy === "dpr") return (a.t.dpr || 0) - (b.t.dpr || 0);
+    if (sortBy === "trueskill") return b.trueskill - a.trueskill;
+    if (sortBy === "autonWinPct") return b.autonWinPct - a.autonWinPct;
+    return (b.t[sortBy] || 0) - (a.t[sortBy] || 0);
+  });
+
+  const withAllTime = sortRows(rows.filter(r => hasAllTimeData(r.t.num, r.met)));
+  const withoutAllTime = sortRows(rows.filter(r => !hasAllTimeData(r.t.num, r.met)));
+
+  if (!withAllTime.length && !withoutAllTime.length) {
+    tb.innerHTML = `<tr><td colspan="18" style="text-align:center;color:var(--muted);padding:16px;">No teams match the current filters.</td></tr>`;
+    return;
+  }
+
+  const renderRow = ({ t, met, trueskill, autonWinPct }) => {
+    const ps = (k) => `<div style="display:inline-flex;gap:3px;white-space:nowrap;flex-wrap:nowrap;">` + [0,1,2,3].map(v => `<span class="pill ${t[k]===v?"active":""}" style="width:22px;height:20px;font-size:0.72rem;display:inline-flex;flex:0 0 auto;" onclick="setT('${t.num}','${k}',${v})">${v}</span>`).join("") + `</div>`;
+    const cls = (k) => activeCols.has(k) ? ` class="flt-col"` : "";
+    return `<tr>
+      <td${cls("num")}>${teamBtn(t.num)}</td>
+      <td${cls("name")}>${t.name||""}</td>
+      <td${cls("record")}>${met.recordStr}</td>
+      <td${cls("winPct")}>${met.winPct !== null ? met.winPct + "%" : "—"}</td>
+      <td${cls("avgScore")}>${met.avgScore !== null ? met.avgScore.toFixed(1) : "—"}</td>
+      <td${cls("estWin")}><strong>${teamSoloWinProb(t.num)}%</strong></td>
+      <td${cls("S")}>${ps("S")}</td><td${cls("T")}>${ps("T")}</td><td${cls("M")}>${ps("M")}</td><td${cls("A")}>${ps("A")}</td>
+      <td${cls("opr")}>${(t.opr||0).toFixed(1)}</td><td${cls("dpr")}>${(t.dpr||0).toFixed(1)}</td>
+      <td${cls("ccvm")} style="font-weight:700;color:${(t.ccvm||0)>=0?"var(--green)":"var(--red)"};">${(t.ccvm||0).toFixed(1)}</td>
+      <td${cls("sp")}>${t.sp||0}</td>
+      <td${cls("trueskill")}><strong>${trueskill.toFixed(1)}</strong></td>
+      <td${cls("autonWinPct")}>${met.estAutonWinPct !== null ? autonWinPct + "%" : "—"}</td>
+      <td${cls("ap")}>${t.ap||0}</td><td${cls("awp")}>${t.awp||0}</td>
+    </tr>`;
+  };
+
+  let html = withAllTime.map(renderRow).join("");
+  if (withoutAllTime.length) {
+    if (teamTableScope !== "current") {
+      html += `<tr class="no-data-divider"><td colspan="18">No All-Time Data (${withoutAllTime.length} team${withoutAllTime.length === 1 ? "" : "s"})</td></tr>`;
+    }
+    html += withoutAllTime.map(renderRow).join("");
+  }
+  tb.innerHTML = html;
+  renderEventLeaderboards();
+}
+
+function setT(num, k, v) {
+  const up = String(num || "").toUpperCase();
+  if (!up) return;
+  if (!S.teams[up]) {
+    S.teams[up] = { num:up, name:"", S:1, T:1, M:1, A:1, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 };
+  }
+  S.teams[up][k] = v;
+  if (!S.pitScores) S.pitScores = {};
+  S.pitScores[up] = {
+    S: S.teams[up].S ?? 1,
+    T: S.teams[up].T ?? 1,
+    M: S.teams[up].M ?? 1,
+    A: S.teams[up].A ?? 1,
+    [k]: v
+  };
+  Object.keys(S.prof).forEach(s => { if (S.prof[s].team === up && !(s==="me"&&S.locked)) S.prof[s][k] = v; });
+  save(); renderTeams(); renderCards(); renderSched();
+}
+
+function newTeam() {
+  const n = prompt("Team Number:"); if (!n) return;
+  const c = n.trim().toUpperCase();
+  S.teams[c] = { num:c, name:prompt("Team Name:")||"", S:1, T:1, M:1, A:1, opr:38, dpr:38, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 };
+  save(); solveCurrentStats(); renderTeams(); renderCards();
+}
+
+let hydratingRoster = false;
+async function hydrateTeamNamesAndStats(nums, forceAll = false) {
+  if (!S.tok || hydratingRoster) return;
+  const targets = nums.filter(n => n && (forceAll || !S.teams[n] || !S.teams[n].name));
+  if (!targets.length) return;
+  hydratingRoster = true;
+  const h = { "Authorization": "Bearer " + S.tok, "Accept": "application/json" };
+  const base = "https://events.vex.com/api/v2";
+  let changed = false;
+  try {
+    for (let i = 0; i < targets.length; i += 20) {
+      const chunk = targets.slice(i, i + 20);
+      const query = chunk.map(n => `number[]=${encodeURIComponent(n)}`).join("&");
+      const tr = await vexFetch(`${base}/teams?${query}&program[]=1&per_page=100`, h);
+      if (!tr.ok) continue;
+      const tj = await tr.json();
+      if (tj.data) {
+        tj.data.forEach(t => {
+          const nm = String(t.number || "").toUpperCase();
+          const tname = t.team_name || t.name || "";
+          if (!nm) return;
+          const savedPit = (S.pitScores && S.pitScores[nm]) || {};
+      if (!S.teams[nm]) S.teams[nm] = { num:nm, name:tname, S:savedPit.S??1, T:savedPit.T??1, M:savedPit.M??1, A:savedPit.A??1, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 };
+          else if (tname && S.teams[nm].name !== tname) { S.teams[nm].name = tname; changed = true; }
+        });
+      }
+    }
+    if (changed) {
+      save();
+      renderTeams();
+      renderCards();
+      if (activeModalTeam && document.getElementById("tModal").classList.contains("open")) {
+        renderTeamModal(activeModalTeam);
+      }
+    }
+  } catch (e) {}
+  hydratingRoster = false;
+}
+
+async function forceHydrateVisible(forceAll = false) {
+  const nums = getVisibleTeamNums();
+  setStatus(`Refreshing names & rankings for ${nums.length} teams...`);
+  await hydrateTeamNamesAndStats(nums, forceAll);
+  hydratingStats = false;
+  await hydrateEventRankingsAndSkills(nums);
+  setStatus(`Active Event: <span id="evNameDisplay">${S.eventNames[S.sku] || S.evName || S.sku}</span> — Hydrated ${nums.length} teams.`, true);
+}
+
+let hydratingStats = false;
+async function hydrateEventRankingsAndSkills(nums) {
+  if (!S.tok || hydratingStats || !S.sku) return;
+  const evMap = (S.eventStats && S.eventStats[S.sku]) || {};
+  const hasAny = nums.some(n => evMap[n] && ((evMap[n].wins || 0) + (evMap[n].losses || 0) + (evMap[n].ap || 0) + (evMap[n].sp || 0) > 0));
+  if (hasAny) return;
+  hydratingStats = true;
+  const h = { "Authorization": "Bearer " + S.tok, "Accept": "application/json" };
+  const base = "https://events.vex.com/api/v2";
+  try {
+    const er = await vexFetch(`${base}/events?sku[]=${encodeURIComponent(S.sku)}`, h);
+    if (!er.ok) { hydratingStats = false; return; }
+    const ed = await er.json();
+    const ev = ed.data && ed.data[0];
+    if (!ev) { hydratingStats = false; return; }
+    const eid = ev.id;
+    const did = (ev.divisions && ev.divisions[0]) ? ev.divisions[0].id : 1;
+    const rr = await vexFetch(`${base}/events/${eid}/divisions/${did}/rankings?per_page=250`, h);
+    await sleep(200);
+    const sr = await vexFetch(`${base}/events/${eid}/skills?per_page=250`, h);
+    const [rj, sj] = await Promise.all([rr.json(), sr.json()]);
+    if (!S.eventStats[S.sku]) S.eventStats[S.sku] = {};
+    if (!S.eventRankings) S.eventRankings = {};
+    if (!S.eventSkills) S.eventSkills = {};
+    S.eventRankings[S.sku] = [];
+    S.eventSkills[S.sku] = [];
+    if (rj.data) rj.data.forEach(r => {
+      const nm = String((r.team && r.team.name) || "").toUpperCase();
+      if (!nm) return;
+      S.eventStats[S.sku][nm] = {
+        ...(S.eventStats[S.sku][nm] || {}),
+        ap: r.ap || 0,
+        sp: r.sp || 0,
+        wins: r.wins || 0,
+        losses: r.losses || 0,
+        ties: r.ties || 0,
+        awp: Math.max(0, (r.wp || 0) - (r.wins || 0) * 2 - (r.ties || 0))
+      };
+    });
+    if (sj.data) sj.data.forEach(sk => {
+      const nm = String((sk.team && sk.team.name) || "").toUpperCase();
+      if (!nm) return;
+      if (!S.eventStats[S.sku][nm]) S.eventStats[S.sku][nm] = {};
+      if (sk.type === "driver") S.eventStats[S.sku][nm].skillsDriver = Math.max(S.eventStats[S.sku][nm].skillsDriver || 0, sk.score || 0);
+      if (sk.type === "programming") S.eventStats[S.sku][nm].skillsProg = Math.max(S.eventStats[S.sku][nm].skillsProg || 0, sk.score || 0);
+    });
+    solveCurrentStats();
+    save();
+    renderTeams();
+    renderSched();
+  } catch (e) {}
+  hydratingStats = false;
+}
+
+async function syncApi() {
+  save();
+  if (!S.tok) { setStatus("Paste your API v2 Bearer token first (or use Quick Paste Import)."); return; }
+  const h = { "Authorization": "Bearer " + S.tok, "Accept": "application/json" }, base = "https://events.vex.com/api/v2";
+  try {
+    setStatus(`Fetching ${S.sku}...`);
+    const er = await vexFetch(`${base}/events?sku[]=${encodeURIComponent(S.sku)}`, h);
+    if (!er.ok) throw new Error(`HTTP ${er.status}`);
+    const ed = await er.json(); if (!ed.data || !ed.data.length) throw new Error("Event not found");
+    const ev = ed.data[0], eid = ev.id, did = (ev.divisions && ev.divisions[0]) ? ev.divisions[0].id : 1;
+    S.evName = ev.name || S.sku;
+    S.eventNames[S.sku] = S.evName;
+    S.evStart = ev.start || null;
+    S.evEnd = ev.end || null;
+    S.eventDates[S.sku] = { start: S.evStart, end: S.evEnd };
+
+    const tr = await vexFetch(`${base}/events/${eid}/teams?per_page=250&page=1`, h);
+    await sleep(200);
+    const mr = await vexFetch(`${base}/events/${eid}/divisions/${did}/matches?round[]=2&per_page=250`, h);
+    await sleep(200);
+    const emr = await vexFetch(`${base}/events/${eid}/divisions/${did}/matches?round[]=6&round[]=3&round[]=4&round[]=5&per_page=250`, h);
+    await sleep(200);
+    const rr = await vexFetch(`${base}/events/${eid}/divisions/${did}/rankings?per_page=250`, h);
+    await sleep(200);
+    const sr = await vexFetch(`${base}/events/${eid}/skills?per_page=250`, h);
+    const [tj0, mj, emj, rj, sj] = await Promise.all([tr.json(), mr.json(), emr.json(), rr.json(), sr.json()]);
+    let tj = tj0;
+    if (tj0 && tj0.meta && tj0.meta.last_page > 1) {
+      const extraPages = [];
+      for (let p = 2; p <= Math.min(tj0.meta.last_page, 10); p++) {
+        extraPages.push(vexFetch(`${base}/events/${eid}/teams?per_page=250&page=${p}`, h).then(r => r.json()));
+      }
+      const rest = await Promise.all(extraPages);
+      tj = { data: [...(tj0.data || []), ...rest.flatMap(x => x.data || [])] };
+    }
+
+    if (!S.eventStats) S.eventStats = {};
+    if (!S.eventRankings) S.eventRankings = {};
+    if (!S.eventSkills) S.eventSkills = {};
+    if (!S.eventRosters) S.eventRosters = {};
+    if (!S.eventStats[S.sku]) S.eventStats[S.sku] = {};
+    S.eventRosters[S.sku] = [];
+
+    if (tj.data) tj.data.forEach(t => {
+      const nm = String(t.number || (t.team && t.team.name) || "").toUpperCase();
+      const tname = t.team_name || t.name || "";
+      if (!nm) return;
+      if (!S.eventRosters[S.sku].includes(nm)) S.eventRosters[S.sku].push(nm);
+      if (!S.teams[nm]) S.teams[nm] = { num:nm, name:tname, S:1, T:1, M:1, A:1, opr:0, dpr:0, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 };
+      else if (tname) S.teams[nm].name = tname;
+    });
+    if (rj.data) {
+      S.eventRankings[S.sku] = rj.data.map((r, i) => ({
+        rank: r.rank || (i + 1),
+        team: (r.team && r.team.name) ? String(r.team.name).toUpperCase() : "",
+        wins: r.wins || 0,
+        losses: r.losses || 0,
+        ties: r.ties || 0,
+        wp: r.wp || 0,
+        ap: r.ap || 0,
+        sp: r.sp || 0,
+        highScore: r.high_score || 0
+      })).filter(x => x.team).sort((a, b) => (a.rank || 999) - (b.rank || 999));
+      rj.data.forEach(r => {
+        const nm = r.team && r.team.name;
+        if (nm) {
+          if (!S.teams[nm]) S.teams[nm] = { num:nm, name:"", S:1, T:1, M:1, A:1, opr:38, dpr:38, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 };
+          S.eventStats[S.sku][nm] = {
+            ...(S.eventStats[S.sku][nm] || {}),
+            ap: r.ap||0,
+            sp: r.sp||0,
+            wins: r.wins||0,
+            losses: r.losses||0,
+            ties: r.ties||0,
+            awp: Math.max(0,(r.wp||0)-(r.wins||0)*2-(r.ties||0))
+          };
+        }
+      });
+    }
+    if (sj.data) {
+      const byTeam = {};
+      sj.data.forEach(sk => {
+        const nm = sk.team && String(sk.team.name || "").toUpperCase();
+        if (!nm) return;
+        if (!byTeam[nm]) byTeam[nm] = { team: nm, driver: 0, prog: 0, attempts: 0 };
+        byTeam[nm].attempts += sk.attempts || 1;
+        if (sk.type === "driver") byTeam[nm].driver = Math.max(byTeam[nm].driver, sk.score || 0);
+        if (sk.type === "programming") byTeam[nm].prog = Math.max(byTeam[nm].prog, sk.score || 0);
+        if (!S.eventStats[S.sku][nm]) S.eventStats[S.sku][nm] = {};
+        if (sk.type === "driver") S.eventStats[S.sku][nm].skillsDriver = Math.max(S.eventStats[S.sku][nm].skillsDriver || 0, sk.score || 0);
+        if (sk.type === "programming") S.eventStats[S.sku][nm].skillsProg = Math.max(S.eventStats[S.sku][nm].skillsProg || 0, sk.score || 0);
+      });
+      S.eventSkills[S.sku] = Object.values(byTeam)
+        .map(x => ({ ...x, total: x.driver + x.prog }))
+        .sort((a, b) => b.total - a.total || b.driver - a.driver)
+        .map((x, idx) => ({ ...x, rank: idx + 1 }));
+    }
+    if (mj.data) {
+      S.matches = S.matches.filter(m => m.eventSku !== S.sku);
+      const newMatches = mj.data.map(m => {
+        const ra = m.alliances.find(a=>a.color==="red")||{teams:[],score:0}, ba = m.alliances.find(a=>a.color==="blue")||{teams:[],score:0};
+        const dqTeams = [
+          ...(ra.dq || ra.disqualified ? ra.teams.map(x => x.team && x.team.name).filter(Boolean) : []),
+          ...(ba.dq || ba.disqualified ? ba.teams.map(x => x.team && x.team.name).filter(Boolean) : []),
+          ...ra.teams.filter(x => x.dq || x.disqualified).map(x => x.team && x.team.name).filter(Boolean),
+          ...ba.teams.filter(x => x.dq || x.disqualified).map(x => x.team && x.team.name).filter(Boolean)
+        ];
+        return { eventSku: S.sku, name:m.name||`Q${m.matchnum}`, red:ra.teams.map(x=>x.team.name), blue:ba.teams.map(x=>x.team.name), redScore:ra.score||0, blueScore:ba.score||0, dq:dqTeams, scored:Boolean(m.scored)||(ra.score>0||ba.score>0) };
+      });
+      S.matches.push(...newMatches);
+    }
+    if (!S.elimMatches) S.elimMatches = [];
+    S.elimMatches = S.elimMatches.filter(m => m.eventSku !== S.sku);
+    if (emj && emj.data) {
+      const newElims = emj.data.map(m => {
+        const ra = m.alliances.find(a=>a.color==="red")||{teams:[],score:0}, ba = m.alliances.find(a=>a.color==="blue")||{teams:[],score:0};
+        const skuUp = String(S.sku || "").trim().toUpperCase();
+        return { eventSku: skuUp, scheduled: m.scheduled || S.evEnd || S.evStart || null, name:m.name||`E${m.matchnum}`, red:ra.teams.map(x=>x.team.name), blue:ba.teams.map(x=>x.team.name), redScore:ra.score||0, blueScore:ba.score||0, scored:Boolean(m.scored)||(ra.score>0||ba.score>0) };
+      });
+      S.elimMatches.push(...newElims);
+    }
+    solveCurrentStats(); save(); renderTeams(); renderSched(); renderCards(); hydrateTeamNamesAndStats(S.eventRosters[S.sku] || Object.keys(S.teams));
+    setStatus(`Active Event: <strong id="evNameDisplay">${S.evName}</strong> — Synced. Click any team # and use "Fetch Season History" for their All Year stats.`, true);
+  } catch (e) { setStatus(e.message.includes("429") ? "VEX API rate limit (HTTP 429) — wait ~30–60s and try Sync again (cached responses are kept)." : `Sync error (${e.message}). Use Quick Paste Import if CORS/Wi-Fi blocks direct API calls.`); }
+}
+
+function addLog(silent = false) {
+  calcStrat();
+  const curMatch = (S.matches || []).find(m => m.eventSku === S.sku && m.name === S.curM);
+  let res = "Pending";
+  if (curMatch && curMatch.scored) {
+    const isB = curMatch.blue.includes(S.myTeam);
+    const myS = isB ? curMatch.blueScore : curMatch.redScore;
+    const opS = isB ? curMatch.redScore : curMatch.blueScore;
+    res = myS > opS ? "Win" : (myS < opS ? "Loss" : "Pending");
+  }
+  S.log.unshift({
+    m: S.curM || "Q?",
+    pt: S.prof.pt.team || "Custom",
+    op: `${S.prof.opp1.team || "Opp1"} & ${S.prof.opp2.team || "Opp2"}`,
+    mix: document.getElementById("oMix").textContent,
+    tog: document.getElementById("oTog").textContent,
+    res,
+    notes: curMatch && curMatch.scored ? `Final: ${curMatch.redScore}-${curMatch.blueScore}` : ""
+  });
+  save();
+  renderLog();
+  if (!silent) alert("Saved to Match Log!");
+}
+
+function renderLog() {
+  const tb = document.getElementById("logBody");
+  if (!S.log.length) { tb.innerHTML = `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:18px;">No logged matches yet.</td></tr>`; return; }
+  tb.innerHTML = S.log.map((x,i) => `<tr><td><b>${x.m}</b></td><td>${teamBtn(x.pt)}</td><td>${x.op}</td><td>${x.mix}</td><td>${x.tog}</td>
+    <td><select onchange="S.log[${i}].res=this.value;save();"><option ${x.res==="Pending"?"selected":""}>Pending</option><option ${x.res==="Win"?"selected":""}>Win</option><option ${x.res==="Loss"?"selected":""}>Loss</option></select></td>
+    <td><input value="${x.notes||""}" onchange="S.log[${i}].notes=this.value;save();" style="width:100%;"></td></tr>`).join("");
+}
+
+function doPaste() {
+  const raw = document.getElementById("pTxt").value.trim(); if (!raw) return;
+  const targetSku = document.getElementById("pSku").value.trim() || S.sku;
+  let imported = [];
+  try {
+    const j = JSON.parse(raw);
+    if (j.data && Array.isArray(j.data)) imported = j.data.map(m => {
+      const ra = m.alliances.find(a=>a.color==="red")||{teams:[],score:0}, ba = m.alliances.find(a=>a.color==="blue")||{teams:[],score:0};
+      const dqTeams = [
+        ...ra.teams.filter(x => x.dq || x.disqualified).map(x => x.team && x.team.name).filter(Boolean),
+        ...ba.teams.filter(x => x.dq || x.disqualified).map(x => x.team && x.team.name).filter(Boolean)
+      ];
+      return { eventSku: targetSku, name:m.name||`Q${m.matchnum}`, red:ra.teams.map(x=>x.team.name), blue:ba.teams.map(x=>x.team.name), redScore:ra.score||0, blueScore:ba.score||0, dq:dqTeams, scored:Boolean(m.scored)||(ra.score>0||ba.score>0) };
+    });
+  } catch (e) {
+    raw.split(/\n+/).forEach((l, i) => {
+      const ts = l.match(/\b\d{2,5}[A-Z]?\b/g);
+      if (ts && ts.length >= 4) {
+        ts.slice(0,4).forEach(t => { if (!S.teams[t]) S.teams[t] = { num:t, name:"", S:1, T:1, M:1, A:1, opr:38, dpr:38, ccvm:0, ap:0, awp:0, sp:0, wins:0, losses:0, ties:0, skillsDriver:0, skillsProg:0 }; });
+        const sc = l.match(/(\d+)\s*[-–]\s*(\d+)/);
+        imported.push({ eventSku: targetSku, name:`Q${i+1}`, red:[ts[0],ts[1]], blue:[ts[2],ts[3]], redScore:sc?+sc[1]:0, blueScore:sc?+sc[2]:0, scored:Boolean(sc) });
+      }
+    });
+  }
+  if (imported.length) {
+    S.matches = S.matches.filter(m => m.eventSku !== targetSku);
+    S.matches.push(...imported);
+  }
+  solveCurrentStats(); save(); renderTeams(); renderSched(); renderCards();
+  document.getElementById("pModal").classList.remove("open");
+  setStatus(`Imported ${imported.length} matches into event ${targetSku}.`);
+}
+
+function exportJson() {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(S, null, 2)], { type: "application/json" }));
+  a.download = `10565A-backup-${S.sku}.json`; a.click();
+}
+
+
+function renderEventLeaderboards() {
+  const qBody = document.getElementById("qualRankBody");
+  const sBody = document.getElementById("skillsRankBody");
+  const qMeta = document.getElementById("qualRankMeta");
+  const sMeta = document.getElementById("skillsRankMeta");
+  if (!qBody || !sBody) return;
+
+  const sku = S.sku || "";
+  const evTitle = (S.eventNames && S.eventNames[sku]) || sku || "Event";
+  const dates = S.eventDates && S.eventDates[sku];
+  const endStr = (sku === S.sku && S.evEnd) || (dates && dates.end);
+  const startStr = (sku === S.sku && S.evStart) || (dates && dates.start);
+  const hasVerifiedDate = Boolean(endStr || startStr);
+  const now = Date.now();
+  const isEnded = endStr ? (Date.parse(endStr) + 24 * 60 * 60 * 1000 < now) : false;
+  const isLive = !isEnded && (startStr ? (Date.parse(startStr) <= now) : true);
+  const stateLabel = !hasVerifiedDate ? "Date Unverified" : (isEnded ? "Final Rankings" : (isLive ? "Live Rankings" : "Event Rankings"));
+  const sqMeta = document.getElementById("schedQualRankMeta");
+  const ssMeta = document.getElementById("schedSkillsRankMeta");
+  if (qMeta) qMeta.textContent = `${evTitle} (${sku}) • ${stateLabel}`;
+  if (sMeta) sMeta.textContent = `${sku} • Driver + Prog`;
+  if (sqMeta) sqMeta.textContent = `${evTitle} (${sku}) • ${stateLabel}`;
+  if (ssMeta) ssMeta.textContent = `${sku} • Driver + Prog`;
+
+  let ranks = ((S.eventRankings && S.eventRankings[sku]) || []).slice().sort((a, b) => (a.rank || 999) - (b.rank || 999));
+  if (!ranks.length && S.eventStats && S.eventStats[sku]) {
+    ranks = Object.entries(S.eventStats[sku]).map(([team, st]) => ({
+      rank: 0,
+      team,
+      wins: st.wins || 0,
+      losses: st.losses || 0,
+      ties: st.ties || 0,
+      wp: (st.wins || 0) * 2 + (st.ties || 0) + (st.awp || 0),
+      ap: st.ap || 0,
+      sp: st.sp || 0,
+      highScore: 0
+    })).filter(r => r.wins + r.losses + r.ties + r.wp + r.ap + r.sp > 0)
+      .sort((a, b) => (a.rank || 999) - (b.rank || 999) || b.wp - a.wp || b.ap - a.ap || b.sp - a.sp)
+      .map((r, i) => ({ ...r, rank: i + 1 }));
+  }
+
+  if (!ranks.length) {
+    qBody.innerHTML = `<tr><td colspan="7" style="text-align:center;color:var(--muted);">No qualification rankings synced for ${sku} yet.</td></tr>`;
+  } else {
+    const qHtml = ranks.map(r => {
+      const isMe = r.team === S.myTeam;
+      return `<tr style="${isMe ? "background:rgba(250,204,21,0.12);" : ""}">
+        <td><strong>#${r.rank}</strong></td>
+        <td>${teamBtn(r.team)}</td>
+        <td>${r.wins}-${r.losses}-${r.ties}</td>
+        <td><strong>${r.wp}</strong></td>
+        <td>${r.ap}</td>
+        <td>${r.sp}</td>
+        <td>${r.highScore || "—"}</td>
+      </tr>`;
+    }).join("");
+    qBody.innerHTML = qHtml;
+    const sqBody = document.getElementById("schedQualRankBody");
+    if (sqBody) sqBody.innerHTML = qHtml;
+  }
+
+  let skills = (S.eventSkills && S.eventSkills[sku]) || [];
+  if (!skills.length && S.eventStats && S.eventStats[sku]) {
+    skills = Object.entries(S.eventStats[sku]).map(([team, st]) => ({
+      team,
+      driver: st.skillsDriver || 0,
+      prog: st.skillsProg || 0,
+      total: (st.skillsDriver || 0) + (st.skillsProg || 0),
+      attempts: 0
+    })).filter(x => x.total > 0)
+      .sort((a, b) => b.total - a.total || b.driver - a.driver)
+      .map((x, i) => ({ ...x, rank: i + 1 }));
+  }
+
+  if (!skills.length) {
+    sBody.innerHTML = `<tr><td colspan="6" style="text-align:center;color:var(--muted);">No skills scores synced for ${sku} yet.</td></tr>`;
+  } else {
+    const sHtml = skills.map(x => {
+      const isMe = x.team === S.myTeam;
+      return `<tr style="${isMe ? "background:rgba(250,204,21,0.12);" : ""}">
+        <td><strong>#${x.rank}</strong></td>
+        <td>${teamBtn(x.team)}</td>
+        <td><strong style="color:var(--yellow);">${x.total}</strong></td>
+        <td>${x.driver}</td>
+        <td>${x.prog}</td>
+        <td>${x.attempts || "—"}</td>
+      </tr>`;
+    }).join("");
+    sBody.innerHTML = sHtml;
+    const ssBody = document.getElementById("schedSkillsRankBody");
+    if (ssBody) ssBody.innerHTML = sHtml;
+  }
+
+  // Build "Did Not Attempt Skills" list from event roster, rankings, stats, and matches
+  const attemptedSet = new Set(skills.map(x => String(x.team || "").toUpperCase()).filter(Boolean));
+  const candidateTeams = new Set([
+    ...(((S.eventRosters && S.eventRosters[sku]) || []).map(t => String(t).toUpperCase())),
+    ...ranks.map(r => String(r.team || "").toUpperCase()),
+    ...Object.keys((S.eventStats && S.eventStats[sku]) || {}).map(t => String(t).toUpperCase()),
+    ...(S.matches || []).filter(m => m.eventSku === sku).flatMap(m => [...(m.red || []), ...(m.blue || [])]).map(t => String(t).toUpperCase())
+  ]);
+  const dnaTeams = Array.from(candidateTeams)
+    .filter(t => t && !attemptedSet.has(t))
+    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+
+  const dnaHtml = dnaTeams.length
+    ? dnaTeams.map(t => `<span style="padding:2px 7px;border-radius:6px;background:var(--bg);border:1px solid var(--border);">${teamBtn(t)}</span>`).join("")
+    : `<span>None (all event teams have recorded a skills attempt, or roster not synced yet).</span>`;
+  const dnaMetaText = `${dnaTeams.length} team${dnaTeams.length === 1 ? "" : "s"}`;
+
+  const dnaBody = document.getElementById("skillsDnaBody");
+  const dnaMeta = document.getElementById("skillsDnaMeta");
+  const sDnaBody = document.getElementById("schedSkillsDnaBody");
+  const sDnaMeta = document.getElementById("schedSkillsDnaMeta");
+  if (dnaBody) dnaBody.innerHTML = dnaHtml;
+  if (dnaMeta) dnaMeta.textContent = dnaMetaText;
+  if (sDnaBody) sDnaBody.innerHTML = dnaHtml;
+  if (sDnaMeta) sDnaMeta.textContent = dnaMetaText;
+}
+
+let liveRankTimer = null;
+async function refreshLiveRankingsAndSkills() {
+  if (!S.tok || !S.sku) return;
+  const h = { "Authorization": "Bearer " + S.tok, "Accept": "application/json" };
+  const base = "https://events.vex.com/api/v2";
+  try {
+    const er = await vexFetch(`${base}/events?sku[]=${encodeURIComponent(S.sku)}`, h);
+    if (!er.ok) return;
+    const ed = await er.json();
+    const ev = ed.data && ed.data[0];
+    if (!ev) return;
+    const did = (ev.divisions && ev.divisions[0]) ? ev.divisions[0].id : 1;
+    const [rr, sr] = await Promise.all([
+      vexFetch(`${base}/events/${ev.id}/divisions/${did}/rankings?per_page=250`, h),
+      vexFetch(`${base}/events/${ev.id}/skills?per_page=250`, h)
+    ]);
+    const [rj, sj] = await Promise.all([
+      rr.ok ? rr.json() : { data: [] },
+      sr.ok ? sr.json() : { data: [] }
+    ]);
+    if (!S.eventStats[S.sku]) S.eventStats[S.sku] = {};
+    if (!S.eventRankings) S.eventRankings = {};
+    if (!S.eventSkills) S.eventSkills = {};
+    if (rj.data && rj.data.length) {
+      S.eventRankings[S.sku] = rj.data.map((r, i) => ({
+        rank: r.rank || (i + 1),
+        team: (r.team && r.team.name) ? String(r.team.name).toUpperCase() : "",
+        wins: r.wins || 0, losses: r.losses || 0, ties: r.ties || 0,
+        wp: r.wp || 0, ap: r.ap || 0, sp: r.sp || 0, highScore: r.high_score || 0
+      })).filter(x => x.team);
+      rj.data.forEach(r => {
+        const nm = r.team && r.team.name;
+        if (!nm) return;
+        S.eventStats[S.sku][nm] = {
+          ...(S.eventStats[S.sku][nm] || {}),
+          ap: r.ap || 0, sp: r.sp || 0, wins: r.wins || 0, losses: r.losses || 0, ties: r.ties || 0,
+          awp: Math.max(0, (r.wp || 0) - (r.wins || 0) * 2 - (r.ties || 0))
+        };
+      });
+    }
+    if (sj.data && sj.data.length) {
+      const byTeam = {};
+      sj.data.forEach(sk => {
+        const nm = sk.team && String(sk.team.name || "").toUpperCase();
+        if (!nm) return;
+        if (!byTeam[nm]) byTeam[nm] = { team: nm, driver: 0, prog: 0, attempts: 0 };
+        byTeam[nm].attempts += sk.attempts || 1;
+        if (sk.type === "driver") byTeam[nm].driver = Math.max(byTeam[nm].driver, sk.score || 0);
+        if (sk.type === "programming") byTeam[nm].prog = Math.max(byTeam[nm].prog, sk.score || 0);
+        if (!S.eventStats[S.sku][nm]) S.eventStats[S.sku][nm] = {};
+        if (sk.type === "driver") S.eventStats[S.sku][nm].skillsDriver = Math.max(S.eventStats[S.sku][nm].skillsDriver || 0, sk.score || 0);
+        if (sk.type === "programming") S.eventStats[S.sku][nm].skillsProg = Math.max(S.eventStats[S.sku][nm].skillsProg || 0, sk.score || 0);
+      });
+      S.eventSkills[S.sku] = Object.values(byTeam)
+        .map(x => ({ ...x, total: x.driver + x.prog }))
+        .sort((a, b) => b.total - a.total || b.driver - a.driver)
+        .map((x, idx) => ({ ...x, rank: idx + 1 }));
+    }
+    solveCurrentStats();
+    save();
+    renderEventLeaderboards();
+  } catch (e) {}
+}
+
+load(); solveCurrentStats(); renderCards(); renderTeams(); renderSched(); renderLog(); hydrateTeamNamesAndStats(Object.keys(S.teams));
+if (!liveRankTimer) {
+  liveRankTimer = setInterval(() => {
+    if ((document.getElementById("p-teams") && document.getElementById("p-teams").classList.contains("active")) || (document.getElementById("p-ranks") && document.getElementById("p-ranks").classList.contains("active"))) {
+      refreshLiveRankingsAndSkills();
+    }
+  }, 60000);
+}
+</script>
+</body>
+</html>
