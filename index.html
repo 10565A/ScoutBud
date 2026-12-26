@@ -177,6 +177,30 @@
     flex-wrap: wrap;
     gap: 4px;
   }
+  .hl-ally {
+    background: rgba(249, 115, 22, 0.24);
+    border: 1px solid rgba(251, 146, 60, 0.85);
+    color: #fdba74 !important;
+    border-radius: 5px;
+    padding: 0 5px;
+    text-decoration: none;
+    box-shadow: 0 0 0 1px rgba(249, 115, 22, 0.25);
+  }
+  .hl-opp {
+    background: rgba(239, 68, 68, 0.26);
+    border: 1px solid rgba(248, 113, 113, 0.88);
+    color: #fca5a5 !important;
+    border-radius: 5px;
+    padding: 0 5px;
+    text-decoration: none;
+    box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.28);
+  }
+  .hl-swatch {
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+    display: inline-block;
+  }
 </style>
 </head>
 <body>
@@ -239,7 +263,7 @@
 
   <div id="p-sched" class="panel">
     <div class="card" style="margin-bottom:14px;">
-      <div class="chead"><span>Qualification Schedule & Dynamic Win Probabilities</span><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;"><label style="display:inline-flex;align-items:center;gap:6px;font-size:0.8rem;font-weight:600;color:var(--text);cursor:pointer;"><input type="checkbox" id="chkMyTeamOnly" onchange="renderSched()"> Only show matches my team was involved in</label><span class="proj-key"><span class="proj-badge">(P)</span> Projected winner before match</span><span class="sub" id="schedScopeNote">Current Event schedule • Click any team # for profile & all-time stats</span></div></div>
+      <div class="chead"><span>Qualification Schedule & Dynamic Win Probabilities</span><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;"><label style="display:inline-flex;align-items:center;gap:6px;font-size:0.8rem;font-weight:600;color:var(--text);cursor:pointer;"><input type="checkbox" id="chkMyTeamOnly" onchange="renderSched()"> Only show matches my team was involved in</label><label style="display:inline-flex;align-items:center;gap:5px;font-size:0.8rem;font-weight:700;color:#fdba74;cursor:pointer;" title="Highlight future alliance mates in orange across the qual schedule"><input type="checkbox" id="chkHlAllies" onchange="renderSched()"> <span class="hl-swatch" style="background:#f97316;"></span> Future Allies</label><label style="display:inline-flex;align-items:center;gap:5px;font-size:0.8rem;font-weight:700;color:#fca5a5;cursor:pointer;" title="Highlight future opponents in red across the qual schedule"><input type="checkbox" id="chkHlOpps" onchange="renderSched()"> <span class="hl-swatch" style="background:#ef4444;"></span> Future Opponents</label><span class="proj-key"><span class="proj-badge">(P)</span> Projected winner before match</span><span class="sub" id="schedScopeNote">Current Event schedule • Click any team # for profile & all-time stats</span></div></div>
       <div style="overflow-x:auto;"><table><thead><tr><th>Match</th><th>Side</th><th id="hdrCol1">Red</th><th id="hdrCol2">Blue</th><th>Score</th><th>Red Win %</th><th>Blue Win %</th><th>Action</th></tr></thead><tbody id="schedBody"></tbody></table></div>
     </div>
     <div class="card">
@@ -577,11 +601,12 @@ function tab(id, btn) {
   }
 }
 
-function teamBtn(num) {
+function teamBtn(num, hlClass = "") {
   if (!num) return "";
   const up = String(num).toUpperCase();
   const isMe = up === String(S.myTeam || "").toUpperCase();
-  return `<button class="tlink${isMe ? " my-team" : ""}" onclick="openTeamModal('${up}')">${up}</button>`;
+  const extra = [isMe ? "my-team" : "", hlClass].filter(Boolean).join(" ");
+  return `<button class="tlink${extra ? " " + extra : ""}" onclick="openTeamModal('${up}')">${up}</button>`;
 }
 
 function computeStatsForScope(scope) {
@@ -1405,6 +1430,33 @@ function renderSched() {
   if (h1) h1.textContent = "Red";
   if (h2) h2.textContent = "Blue";
 
+  const hlAllies = Boolean(document.getElementById("chkHlAllies") && document.getElementById("chkHlAllies").checked);
+  const hlOpps = Boolean(document.getElementById("chkHlOpps") && document.getElementById("chkHlOpps").checked);
+  const meUp = String(me || "").toUpperCase();
+  const futureSource = curMatches.some(m => !m.scored) ? curMatches.filter(m => !m.scored) : curMatches;
+  const futureAllySet = new Set();
+  const futureOppSet = new Set();
+  futureSource.forEach(m => {
+    const r = (m.red || []).map(x => String(x || "").toUpperCase());
+    const b = (m.blue || []).map(x => String(x || "").toUpperCase());
+    if (r.includes(meUp)) {
+      r.forEach(t => { if (t && t !== meUp) futureAllySet.add(t); });
+      b.forEach(t => { if (t && t !== meUp) futureOppSet.add(t); });
+    } else if (b.includes(meUp)) {
+      b.forEach(t => { if (t && t !== meUp) futureAllySet.add(t); });
+      r.forEach(t => { if (t && t !== meUp) futureOppSet.add(t); });
+    }
+  });
+  const getHlClass = (teamNum) => {
+    const t = String(teamNum || "").toUpperCase();
+    if (!t || t === meUp) return "";
+    const isA = hlAllies && futureAllySet.has(t);
+    const isO = hlOpps && futureOppSet.has(t);
+    if (isO) return "hl-opp";
+    if (isA) return "hl-ally";
+    return "";
+  };
+
   tb.innerHTML = list.map(m => {
     const isB = m.blue.includes(me), isR = m.red.includes(me);
     const myA = isB ? m.blue : m.red, opA = isB ? m.red : m.blue;
@@ -1426,8 +1478,8 @@ function renderSched() {
     // Column 2 is always Blue (10565A's alliance when Blue, or opponents when 10565A is Red).
     const redTag = (redWon && isR) ? `<span class="win-tag">WIN</span>` : "";
     const blueTag = (blueWon && isB) ? `<span class="win-tag">WIN</span>` : "";
-    const redMain = (isR ? `${teamBtn(me)} & ${teamBtn(pt)}` : `${teamBtn(m.red[0])} & ${teamBtn(m.red[1])}`) + redTag;
-    const blueMain = (isB ? `${teamBtn(me)} & ${teamBtn(pt)}` : `${teamBtn(m.blue[0])} & ${teamBtn(m.blue[1])}`) + blueTag;
+    const redMain = (isR ? `${teamBtn(me, getHlClass(me))} & ${teamBtn(pt, getHlClass(pt))}` : `${teamBtn(m.red[0], getHlClass(m.red[0]))} & ${teamBtn(m.red[1], getHlClass(m.red[1]))}`) + redTag;
+    const blueMain = (isB ? `${teamBtn(me, getHlClass(me))} & ${teamBtn(pt, getHlClass(pt))}` : `${teamBtn(m.blue[0], getHlClass(m.blue[0]))} & ${teamBtn(m.blue[1], getHlClass(m.blue[1]))}`) + blueTag;
     const redBadge = redProjectedWin ? `<span class="proj-badge" title="Red projected to win and won">(P)</span>` : "";
     const blueBadge = blueProjectedWin ? `<span class="proj-badge" title="Blue projected to win and won">(P)</span>` : "";
     const redCell = `<div class="cell-flex"><span class="cell-main">${redMain}</span>${redBadge}</div>`;
